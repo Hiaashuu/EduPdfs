@@ -1,0 +1,477 @@
+{
+  "version": 1,
+  "sections": [
+    {
+      "id": "computer_notes",
+      "title_en": "Computer Book",
+      "title_hi": "कम्प्यूटर बुक",
+      "topics": [
+        {
+          "id": "comp_01",
+          "title_en": "01. Introduction to Computer",
+          "title_hi": "01. कम्प्यूटर का परिचय",
+          "file_en": "01.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/01.pdf",
+          "encrypted": true,
+          "file_hi": "01hi.pdf",
+          "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/01hi.pdf"
+        },
+        {
+          "id": "comp_02",
+          "title_en": "02. Computer Architecture",
+          "title_hi": "02. कम्प्यूटर आर्किटेक्चर",
+          "file_en": "02.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/02.pdf",
+          "encrypted": true,
+          "file_hi": "02hi.pdf",
+          "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/02hi.pdf"
+        },
+        {
+          "id": "comp_03",
+          "title_en": "03. Computer Hardware",
+          "title_hi": "03. कम्प्यूटर हार्डवेयर",
+          "file_en": "03.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/03.pdf",
+          "encrypted": true,
+          "file_hi": "03hi.pdf",
+          "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/03hi.pdf"
+        },
+        {
+          "id": "comp_04",
+          "title_en": "04. Computer Memory",
+          "title_hi": "04. कम्प्यूटर मैमोरी",
+          "file_en": "04.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/04.pdf",
+          "encrypted": true,
+          "file_hi": "04hi.pdf",
+          "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/04hi.pdf"
+        },
+        {
+          "id": "comp_05",
+          "title_en": "05. Data Representation",
+          "title_hi": "05. डाटा निरूपण",
+          "file_en": "05.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/05.pdf",
+          "encrypted": true,
+          "file_hi": "05hi.pdf",
+          "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/05hi.pdf"
+        },
+        {
+          "id": "comp_06",
+          "title_en": "06. Computer Software",
+          "title_hi": "06. कम्प्यूटर सॉफ्टवेयर",
+          "file_en": "06.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/06.pdf",
+          "encrypted": true,
+          "file_hi": "06hi.pdf",
+          "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/06hi.pdf"
+        },
+        {
+          "id": "comp_07",
+          "title_en": "07. Operating System",
+          "title_hi": "07. ऑपरेटिंग सिस्टम",
+          "file_en": "07.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/07.pdf",
+          "encrypted": true,
+          "file_hi": "07hi.pdf",
+          "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/07hi.pdf"
+        },
+        {
+          "id": "comp_08",
+          "title_en": "08. Programming Concepts",
+          "title_hi": "08. प्रोग्रामिंग अवधारणाएँ",
+          "file_en": "08.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/08.pdf",
+          "encrypted": true,
+          "file_hi": "08hi.pdf",
+          "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/08hi.pdf"
+        },
+        {
+          "id": "comp_09",
+          "title_en": "09. Microsoft Windows",
+          "title_hi": "09. माइक्रोसॉफ्ट विण्डोज",
+          "file_en": "09.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/09.pdf",
+          "encrypted": true,
+          "file_hi": "09hi.pdf",
+          "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/09hi.pdf"
+        },
+        {
+          "id": "comp_10",
+          "title_en": "10. Microsoft Office",
+          "title_hi": "10. माइक्रोसॉफ्ट ऑफिस",
+          "file_en": "10.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/10.pdf",
+          "encrypted": true,
+          "file_hi": "10hi.pdf",
+          "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/10hi.pdf"
+        },
+        {
+          "id": "comp_11",
+          "title_en": "11. Database Concepts",
+          "title_hi": "11. डाटाबेस की धारणाएँ",
+          "file_en": "11.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/11.pdf",
+          "encrypted": true,
+          "file_hi": "11hi.pdf",
+          "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/11hi.pdf"
+        },
+        {
+          "id": "comp_12",
+          "title_en": "12. Data Communication and Networking",
+          "title_hi": "12. डाटा संचार एवं नेटवर्किंग",
+          "file_en": "12.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/12.pdf",
+          "encrypted": true,
+          "file_hi": "12hi.pdf",
+          "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/12hi.pdf"
+        },
+        {
+          "id": "comp_13",
+          "title_en": "13. Internet and its Services",
+          "title_hi": "13. इण्टरनेट तथा इसकी सेवाएँ",
+          "file_en": "13.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/13.pdf",
+          "encrypted": true,
+          "file_hi": "13hi.pdf",
+          "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/13hi.pdf"
+        },
+        {
+          "id": "comp_14",
+          "title_en": "14. Computer Security",
+          "title_hi": "14. कम्प्यूटर सिक्योरिटी",
+          "file_en": "14.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/14.pdf",
+          "encrypted": true,
+          "file_hi": "14hi.pdf",
+          "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/14hi.pdf"
+        },
+        {
+          "id": "comp_15",
+          "title_en": "15. Overview of Future Technology",
+          "title_hi": "15. भविष्य की तकनीक का अवलोकन",
+          "file_en": "15.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/15.pdf",
+          "encrypted": true,
+          "file_hi": "15hi.pdf",
+          "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/15hi.pdf"
+        },
+        {
+          "id": "comp_16",
+          "title_en": "16. Miscellaneous",
+          "title_hi": "16. आईटी गैजेट्स एवं एप्लीकेशन",
+          "file_en": "16.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/16.pdf",
+          "encrypted": true,
+          "file_hi": "16hi.pdf",
+          "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/16hi.pdf"
+        },
+        {
+          "id": "comp_17",
+          "title_en": "17. Practice Sets (1-5)",
+          "title_hi": "17. प्रैक्टिस सेट्स (1-5)",
+          "file_en": "17.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/17.pdf",
+          "encrypted": true,
+          "file_hi": "17hi.pdf",
+          "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/17hi.pdf"
+        },
+        {
+          "id": "comp_18",
+          "title_en": "18. Glossary",
+          "title_hi": "18. Glossary",
+          "file_en": "18.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/18.pdf",
+          "encrypted": true
+        }
+      ]
+    },
+    {
+      "id": "current_affairs",
+      "title_en": "Current Affairs",
+      "title_hi": "करेंट अफेयर्स",
+      "topics": [
+        {
+          "id": "ca_01e",
+          "title_en": "Current Affairs Topic 01E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 01E",
+          "file_en": "01e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/01e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_02e",
+          "title_en": "Current Affairs Topic 02E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 02E",
+          "file_en": "02e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/02e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_03e",
+          "title_en": "Current Affairs Topic 03E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 03E",
+          "file_en": "03e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/03e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_04e",
+          "title_en": "Current Affairs Topic 04E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 04E",
+          "file_en": "04e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/04e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_05e",
+          "title_en": "Current Affairs Topic 05E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 05E",
+          "file_en": "05e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/05e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_06e",
+          "title_en": "Current Affairs Topic 06E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 06E",
+          "file_en": "06e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/06e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_07e",
+          "title_en": "Current Affairs Topic 07E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 07E",
+          "file_en": "07e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/07e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_08e",
+          "title_en": "Current Affairs Topic 08E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 08E",
+          "file_en": "08e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/08e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_09e",
+          "title_en": "Current Affairs Topic 09E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 09E",
+          "file_en": "09e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/09e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_10e",
+          "title_en": "Current Affairs Topic 10E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 10E",
+          "file_en": "10e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/10e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_11e",
+          "title_en": "Current Affairs Topic 11E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 11E",
+          "file_en": "11e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/11e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_12e",
+          "title_en": "Current Affairs Topic 12E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 12E",
+          "file_en": "12e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/12e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_13e",
+          "title_en": "Current Affairs Topic 13E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 13E",
+          "file_en": "13e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/13e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_14e",
+          "title_en": "Current Affairs Topic 14E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 14E",
+          "file_en": "14e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/14e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_15e",
+          "title_en": "Current Affairs Topic 15E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 15E",
+          "file_en": "15e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/15e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_16e",
+          "title_en": "Current Affairs Topic 16E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 16E",
+          "file_en": "16e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/16e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_17e",
+          "title_en": "Current Affairs Topic 17E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 17E",
+          "file_en": "17e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/17e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_18e",
+          "title_en": "Current Affairs Topic 18E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 18E",
+          "file_en": "18e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/18e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_19e",
+          "title_en": "Current Affairs Topic 19E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 19E",
+          "file_en": "19e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/19e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_20e",
+          "title_en": "Current Affairs Topic 20E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 20E",
+          "file_en": "20e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/20e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_21e",
+          "title_en": "Current Affairs Topic 21E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 21E",
+          "file_en": "21e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/21e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_22e",
+          "title_en": "Current Affairs Topic 22E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 22E",
+          "file_en": "22e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/22e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_23e",
+          "title_en": "Current Affairs Topic 23E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 23E",
+          "file_en": "23e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/23e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_24e",
+          "title_en": "Current Affairs Topic 24E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 24E",
+          "file_en": "24e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/24e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_25e",
+          "title_en": "Current Affairs Topic 25E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 25E",
+          "file_en": "25e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/25e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_26e",
+          "title_en": "Current Affairs Topic 26E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 26E",
+          "file_en": "26e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/26e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_27e",
+          "title_en": "Current Affairs Topic 27E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 27E",
+          "file_en": "27e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/27e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_28e",
+          "title_en": "Current Affairs Topic 28E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 28E",
+          "file_en": "28e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/28e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_29e",
+          "title_en": "Current Affairs Topic 29E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 29E",
+          "file_en": "29e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/29e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_30e",
+          "title_en": "Current Affairs Topic 30E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 30E",
+          "file_en": "30e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/30e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_31e",
+          "title_en": "Current Affairs Topic 31E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 31E",
+          "file_en": "31e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/31e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_32e",
+          "title_en": "Current Affairs Topic 32E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 32E",
+          "file_en": "32e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/32e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_33e",
+          "title_en": "Current Affairs Topic 33E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 33E",
+          "file_en": "33e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/33e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_34e",
+          "title_en": "Current Affairs Topic 34E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 34E",
+          "file_en": "34e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/34e.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "ca_35e",
+          "title_en": "Current Affairs Topic 35E",
+          "title_hi": "करेंट अफेयर्स टॉपिक 35E",
+          "file_en": "35e.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/35e.pdf",
+          "encrypted": true
+        }
+      ]
+    }
+  ]
+}
