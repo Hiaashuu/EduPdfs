@@ -188,8 +188,8 @@
     },
     {
       "id": "current_affairs",
-      "title_en": "Current Affairs",
-      "title_hi": "करेंट अफेयर्स",
+      "title_en": "Current Affairs (Dec 2026)",
+      "title_hi": "करेंट अफेयर्स (दिसंबर 2026)",
       "topics": [
         {
           "id": "ca_01e",
@@ -470,6 +470,101 @@
           "file_en": "35e.pdf",
           "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/35e.pdf",
           "encrypted": true
+        }
+      ]
+    },
+    {
+      "id": "static_gk",
+      "title_en": "Static GK",
+      "title_hi": "स्टैटिक GK",
+      "subtitle_en": "Awards, Parks, Rivers & Art",
+      "subtitle_hi": "पुरस्कार, उद्यान, नदियाँ एवं कला",
+      "topics": []
+    },
+    {
+      "id": "general_science",
+      "title_en": "General Science",
+      "title_hi": "सामान्य विज्ञान",
+      "subtitle_en": "Physics • Chemistry • Biology",
+      "subtitle_hi": "भौतिकी • रसायन • जीव विज्ञान",
+      "subsections": [
+        {
+          "id": "gs_physics",
+          "title_en": "Physics",
+          "title_hi": "भौतिक विज्ञान",
+          "topics": []
+        },
+        {
+          "id": "gs_chemistry",
+          "title_en": "Chemistry",
+          "title_hi": "रसायन विज्ञान",
+          "topics": []
+        },
+        {
+          "id": "gs_biology",
+          "title_en": "Biology",
+          "title_hi": "जीव विज्ञान",
+          "topics": []
+        }
+      ]
+    },
+    {
+      "id": "arithmetic_aptitude",
+      "title_en": "Arithmetic Aptitude",
+      "title_hi": "अंकगणित एवं गणित",
+      "subtitle_en": "Maths Books & Shortcuts",
+      "subtitle_hi": "गणित पुस्तकें एवं शॉर्टकट्स",
+      "subsections": [
+        {
+          "id": "math_arithmetic",
+          "title_en": "Arithmetic",
+          "title_hi": "अंकगणित",
+          "topics": []
+        },
+        {
+          "id": "math_advance",
+          "title_en": "Advance Maths",
+          "title_hi": "एडवांस गणित",
+          "topics": []
+        },
+        {
+          "id": "math_di",
+          "title_en": "Data Interpretation",
+          "title_hi": "डेटा इंटरप्रिटेशन",
+          "topics": []
+        }
+      ]
+    },
+    {
+      "id": "other_subjects",
+      "title_en": "Other Subjects",
+      "title_hi": "अन्य विषय",
+      "subtitle_en": "Polity • History • Geography",
+      "subtitle_hi": "राजनीति • इतिहास • भूगोल",
+      "subsections": [
+        {
+          "id": "other_polity",
+          "title_en": "Indian Polity",
+          "title_hi": "भारतीय राजव्यवस्था",
+          "topics": []
+        },
+        {
+          "id": "other_history",
+          "title_en": "History",
+          "title_hi": "इतिहास",
+          "topics": []
+        },
+        {
+          "id": "other_geography",
+          "title_en": "Geography",
+          "title_hi": "भूगोल",
+          "topics": []
+        },
+        {
+          "id": "other_reasoning",
+          "title_en": "Reasoning & English",
+          "title_hi": "रीजनिंग एवं इंग्लिश",
+          "topics": []
         }
       ]
     }
