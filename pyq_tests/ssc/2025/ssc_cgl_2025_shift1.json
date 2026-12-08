@@ -1,0 +1,60 @@
+{
+  "id": "ssc_cgl_2025_s1",
+  "questions": [
+    {
+      "id": 1,
+      "subject": "General Awareness",
+      "question_en": "Who was the Chairman of the Drafting Committee of the Indian Constitution?",
+      "question_hi": "भारतीय संविधान की प्रारूप समिति के अध्यक्ष कौन थे?",
+      "options_en": ["Dr. Rajendra Prasad", "Dr. B. R. Ambedkar", "Jawaharlal Nehru", "Sardar Patel"],
+      "options_hi": ["डॉ. राजेंद्र प्रसाद", "डॉ. बी. आर. अम्बेडकर", "जवाहरलाल नेहरू", "सरदार पटेल"],
+      "correct_index": 1,
+      "explanation_en": "Dr. B. R. Ambedkar was the Chairman of the Drafting Committee.",
+      "explanation_hi": "डॉ. बी. आर. अम्बेडकर प्रारूप समिति के अध्यक्ष थे।"
+    },
+    {
+      "id": 2,
+      "subject": "Computer Awareness",
+      "question_en": "Which shortcut key is used to copy selected text in Windows?",
+      "question_hi": "विंडोज़ में चयनित टेक्स्ट को कॉपी करने के लिए किस शॉर्टकट कुंजी का उपयोग किया जाता है?",
+      "options_en": ["Ctrl + V", "Ctrl + X", "Ctrl + C", "Ctrl + Z"],
+      "options_hi": ["Ctrl + V", "Ctrl + X", "Ctrl + C", "Ctrl + Z"],
+      "correct_index": 2,
+      "explanation_en": "Ctrl + C copies the selected text or item to the clipboard.",
+      "explanation_hi": "Ctrl + C चयनित टेक्स्ट या आइटम को क्लिपबोर्ड पर कॉपी करता है।"
+    },
+    {
+      "id": 3,
+      "subject": "Quantitative Aptitude",
+      "question_en": "What is the average of the first five prime numbers?",
+      "question_hi": "प्रथम पाँच अभाज्य संख्याओं का औसत क्या है?",
+      "options_en": ["5.2", "5.6", "5.8", "6.0"],
+      "options_hi": ["5.2", "5.6", "5.8", "6.0"],
+      "correct_index": 1,
+      "explanation_en": "First five primes: 2, 3, 5, 7, 11. Sum = 28, Average = 28/5 = 5.6.",
+      "explanation_hi": "प्रथम पाँच अभाज्य संख्याएँ: 2, 3, 5, 7, 11। योग = 28, औसत = 28/5 = 5.6।"
+    },
+    {
+      "id": 4,
+      "subject": "Reasoning",
+      "question_en": "If 'BOOK' is coded as 'CPPL', how is 'PEN' coded?",
+      "question_hi": "यदि 'BOOK' को 'CPPL' लिखा जाता है, तो 'PEN' को क्या लिखा जाएगा?",
+      "options_en": ["QFO", "QEO", "PFO", "RFN"],
+      "options_hi": ["QFO", "QEO", "PFO", "RFN"],
+      "correct_index": 0,
+      "explanation_en": "Each letter shifts forward by +1: P→Q, E→F, N→O.",
+      "explanation_hi": "प्रत्येक अक्षर +1 आगे बढ़ता है: P→Q, E→F, N→O।"
+    },
+    {
+      "id": 5,
+      "subject": "Current Affairs",
+      "question_en": "Which city hosts the headquarters of the International Solar Alliance (ISA)?",
+      "question_hi": "अंतर्राष्ट्रीय सौर गठबंधन (ISA) का मुख्यालय किस शहर में स्थित है?",
+      "options_en": ["New Delhi", "Gurugram", "Bengaluru", "Pune"],
+      "options_hi": ["नई दिल्ली", "गुरुग्राम", "बेंगलुरु", "पुणे"],
+      "correct_index": 1,
+      "explanation_en": "ISA is headquartered in Gurugram, Haryana, India.",
+      "explanation_hi": "अंतर्राष्ट्रीय सौर गठबंधन (ISA) का मुख्यालय गुरुग्राम, हरियाणा में है।"
+    }
+  ]
+}
