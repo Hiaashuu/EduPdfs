@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "papers": [
+    {
+      "id": "ssc_cgl_2025_s1",
+      "category": "SSC",
+      "exam_name": "SSC CGL Tier-I",
+      "title_en": "SSC CGL 2025 • Official PYQ Set 1",
+      "title_hi": "SSC CGL 2025 • आधिकारिक PYQ सेट 1",
+      "year": 2025,
+      "date": "14 Sep 2025",
+      "shift": "Shift 1 • 09:00 AM",
+      "duration_minutes": 10,
+      "total_questions": 5,
+      "positive_marks": 2.0,
+      "negative_marks": 0.5,
+      "paper_path": "pyq_tests/ssc/2025/ssc_cgl_2025_shift1.json"
+    },
+    {
+      "id": "rrb_ntpc_2025_s1",
+      "category": "Railway",
+      "exam_name": "RRB NTPC CBT-1",
+      "title_en": "Railway RRB NTPC 2025 • Official PYQ Set 1",
+      "title_hi": "रेलवे RRB NTPC 2025 • आधिकारिक PYQ सेट 1",
+      "year": 2025,
+      "date": "22 Aug 2025",
+      "shift": "Shift 2 • 12:30 PM",
+      "duration_minutes": 10,
+      "total_questions": 5,
+      "positive_marks": 1.0,
+      "negative_marks": 0.33,
+      "paper_path": "pyq_tests/railway/2025/rrb_ntpc_2025_shift1.json"
+    },
+    {
+      "id": "other_exams_2025_s1",
+      "category": "Other",
+      "exam_name": "State & Defence Exams",
+      "title_en": "Competitive GK & Aptitude 2025 • PYQ Set 1",
+      "title_hi": "प्रतियोगी GK एवं गणित 2025 • PYQ सेट 1",
+      "year": 2025,
+      "date": "05 Oct 2025",
+      "shift": "Morning Shift • 10:00 AM",
+      "duration_minutes": 10,
+      "total_questions": 5,
+      "positive_marks": 2.0,
+      "negative_marks": 0.5,
+      "paper_path": "pyq_tests/other/2025/other_gk_2025_set1.json"
+    }
+  ]
+}
