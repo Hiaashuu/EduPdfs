@@ -1,0 +1,60 @@
+{
+  "id": "rrb_ntpc_2025_s1",
+  "questions": [
+    {
+      "id": 1,
+      "subject": "General Science",
+      "question_en": "Which gas is most abundant in the Earth's atmosphere?",
+      "question_hi": "पृथ्वी के वायुमंडल में कौन सी गैस सबसे अधिक मात्रा में पाई जाती है?",
+      "options_en": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Argon"],
+      "options_hi": ["ऑक्सीजन", "नाइट्रोजन", "कार्बन डाइऑक्साइड", "आर्गन"],
+      "correct_index": 1,
+      "explanation_en": "Nitrogen makes up about 78% of Earth's atmosphere.",
+      "explanation_hi": "पृथ्वी के वायुमंडल में नाइट्रोजन लगभग 78% है।"
+    },
+    {
+      "id": 2,
+      "subject": "Railway GK",
+      "question_en": "Where is the headquarters of Indian Railways' Southern Zone located?",
+      "question_hi": "भारतीय रेलवे के दक्षिणी ज़ोन (Southern Railway) का मुख्यालय कहाँ स्थित है?",
+      "options_en": ["Bengaluru", "Chennai", "Secunderabad", "Thiruvananthapuram"],
+      "options_hi": ["बेंगलुरु", "चेन्नई", "सिकंदराबाद", "तिरुवनंतपुरम"],
+      "correct_index": 1,
+      "explanation_en": "Southern Railway zone is headquartered at Chennai.",
+      "explanation_hi": "दक्षिण रेलवे का मुख्यालय चेन्नई में स्थित है।"
+    },
+    {
+      "id": 3,
+      "subject": "Mathematics",
+      "question_en": "A train 150 m long passes a pole in 15 seconds. What is its speed in km/h?",
+      "question_hi": "150 मीटर लंबी एक ट्रेन एक खंभे को 15 सेकंड में पार करती है। किमी/घंटा में उसकी गति क्या है?",
+      "options_en": ["30 km/h", "36 km/h", "40 km/h", "45 km/h"],
+      "options_hi": ["30 किमी/घंटा", "36 किमी/घंटा", "40 किमी/घंटा", "45 किमी/घंटा"],
+      "correct_index": 1,
+      "explanation_en": "Speed = 150/15 = 10 m/s = 10 × 18/5 = 36 km/h.",
+      "explanation_hi": "चाल = 150/15 = 10 मी/से = 10 × 18/5 = 36 किमी/घंटा।"
+    },
+    {
+      "id": 4,
+      "subject": "General Awareness",
+      "question_en": "Which Article of the Indian Constitution deals with the Right to Equality?",
+      "question_hi": "भारतीय संविधान के कौन से अनुच्छेद समानता के अधिकार से संबंधित हैं?",
+      "options_en": ["Articles 14–18", "Articles 19–22", "Articles 23–24", "Articles 25–28"],
+      "options_hi": ["अनुच्छेद 14–18", "अनुच्छेद 19–22", "अनुच्छेद 23–24", "अनुच्छेद 25–28"],
+      "correct_index": 0,
+      "explanation_en": "Articles 14 to 18 guarantee the Right to Equality.",
+      "explanation_hi": "अनुच्छेद 14 से 18 तक समानता का अधिकार प्रदान किया गया है।"
+    },
+    {
+      "id": 5,
+      "subject": "Reasoning",
+      "question_en": "Find the missing number in the series: 2, 6, 12, 20, 30, ?",
+      "question_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 2, 6, 12, 20, 30, ?",
+      "options_en": ["38", "40", "42", "44"],
+      "options_hi": ["38", "40", "42", "44"],
+      "correct_index": 2,
+      "explanation_en": "Differences are +4, +6, +8, +10, +12. So 30 + 12 = 42.",
+      "explanation_hi": "अंतर +4, +6, +8, +10, +12 है। अतः 30 + 12 = 42।"
+    }
+  ]
+}
