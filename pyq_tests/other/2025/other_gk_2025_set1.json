@@ -1,0 +1,60 @@
+{
+  "id": "other_exams_2025_s1",
+  "questions": [
+    {
+      "id": 1,
+      "subject": "Static GK",
+      "question_en": "Which is the largest freshwater lake in India?",
+      "question_hi": "भारत की सबसे बड़ी मीठे पानी की झील कौन सी है?",
+      "options_en": ["Chilika Lake", "Wular Lake", "Dal Lake", "Sambhar Lake"],
+      "options_hi": ["चिल्का झील", "वुलर झील", "डल झील", "सांभर झील"],
+      "correct_index": 1,
+      "explanation_en": "Wular Lake in Jammu & Kashmir is India's largest freshwater lake.",
+      "explanation_hi": "जम्मू-कश्मीर स्थित वुलर झील भारत की सबसे बड़ी मीठे पानी की झील है।"
+    },
+    {
+      "id": 2,
+      "subject": "Polity",
+      "question_en": "Who is the ex-officio Chairman of the Rajya Sabha?",
+      "question_hi": "राज्यसभा का पदेन सभापति कौन होता है?",
+      "options_en": ["President", "Prime Minister", "Vice President", "Speaker"],
+      "options_hi": ["राष्ट्रपति", "प्रधानमंत्री", "उपराष्ट्रपति", "लोकसभा अध्यक्ष"],
+      "correct_index": 2,
+      "explanation_en": "The Vice President of India is the ex-officio Chairman of the Rajya Sabha.",
+      "explanation_hi": "भारत के उपराष्ट्रपति राज्यसभा के पदेन सभापति होते हैं।"
+    },
+    {
+      "id": 3,
+      "subject": "Geography",
+      "question_en": "Which river is known as the 'Sorrow of Bihar'?",
+      "question_hi": "किस नदी को 'बिहार का शोक' कहा जाता है?",
+      "options_en": ["Ganga", "Kosi", "Son", "Gandak"],
+      "options_hi": ["गंगा", "कोसी", "सोन", "गंडक"],
+      "correct_index": 1,
+      "explanation_en": "The Kosi river is known as the Sorrow of Bihar due to frequent floods.",
+      "explanation_hi": "बाढ़ के कारण कोसी नदी को बिहार का शोक कहा जाता है।"
+    },
+    {
+      "id": 4,
+      "subject": "Science",
+      "question_en": "What is the SI unit of Electric Current?",
+      "question_hi": "विद्युत धारा की SI इकाई क्या है?",
+      "options_en": ["Volt", "Ohm", "Ampere", "Watt"],
+      "options_hi": ["वोल्ट", "ओम", "एम्पियर", "वाट"],
+      "correct_index": 2,
+      "explanation_en": "Ampere (A) is the SI unit of electric current.",
+      "explanation_hi": "विद्युत धारा का SI मात्रक एम्पियर (A) है।"
+    },
+    {
+      "id": 5,
+      "subject": "Arithmetic",
+      "question_en": "If 20% of a number is 45, what is the number?",
+      "question_hi": "यदि किसी संख्या का 20%, 45 है, तो वह संख्या क्या है?",
+      "options_en": ["180", "200", "225", "250"],
+      "options_hi": ["180", "200", "225", "250"],
+      "correct_index": 2,
+      "explanation_en": "20% = 1/5. So Number = 45 × 5 = 225.",
+      "explanation_hi": "20% = 1/5। अतः संख्या = 45 × 5 = 225।"
+    }
+  ]
+}
