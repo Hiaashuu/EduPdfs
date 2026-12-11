@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "sections": [
     {
       "id": "railway_exams",
@@ -1196,6 +1196,33 @@
             { "id": "ssc_mts_prac", "base_path": "ssc/mts/practice", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Practice", "group": "PRACTICE SETS", "title_prefix_en": "MTS Practice", "title_prefix_hi": "MTS प्रैक्टिस", "encrypted": true }
           ]
         },
+                {
+          "id": "ssc_notes",
+          "title_en": "Notes",
+          "title_hi": "नोट्स",
+          "categories": ["Economy", "English", "Maths", "Reasoning", "GK", "Computer"],
+          "topics": [
+            { "id": "ssc_econ_01", "title_en": "01. Basics of Economy", "title_hi": "01. Basics of Economy", "file_en": "econ_note_01e.pdf", "file_hi": null, "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/01e.pdf", "url_hi": null, "encrypted": true, "category": "Economy", "group": "ECONOMY NOTES" },
+            { "id": "ssc_econ_02", "title_en": "02. Microeconomics", "title_hi": "02. Microeconomics", "file_en": "econ_note_02e.pdf", "file_hi": null, "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/02e.pdf", "url_hi": null, "encrypted": true, "category": "Economy", "group": "ECONOMY NOTES" },
+            { "id": "ssc_econ_03", "title_en": "03. Inflation and Unemployment", "title_hi": "03. Inflation and Unemployment", "file_en": "econ_note_03e.pdf", "file_hi": null, "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/03e.pdf", "url_hi": null, "encrypted": true, "category": "Economy", "group": "ECONOMY NOTES" },
+            { "id": "ssc_econ_04", "title_en": "04. National Income", "title_hi": "04. National Income", "file_en": "econ_note_04e.pdf", "file_hi": null, "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/04e.pdf", "url_hi": null, "encrypted": true, "category": "Economy", "group": "ECONOMY NOTES" },
+            { "id": "ssc_econ_05", "title_en": "05. Budget and Taxation", "title_hi": "05. Budget and Taxation", "file_en": "econ_note_05e.pdf", "file_hi": null, "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/05e.pdf", "url_hi": null, "encrypted": true, "category": "Economy", "group": "ECONOMY NOTES" },
+            { "id": "ssc_econ_06", "title_en": "06. Monetary Policy", "title_hi": "06. Monetary Policy", "file_en": "econ_note_06e.pdf", "file_hi": null, "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/06e.pdf", "url_hi": null, "encrypted": true, "category": "Economy", "group": "ECONOMY NOTES" },
+            { "id": "ssc_econ_07", "title_en": "07. Banking System (Part 1)", "title_hi": "07. Banking System (Part 1)", "file_en": "econ_note_07e.pdf", "file_hi": null, "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/07e.pdf", "url_hi": null, "encrypted": true, "category": "Economy", "group": "ECONOMY NOTES" },
+            { "id": "ssc_econ_08", "title_en": "08. Banking System (Part 2)", "title_hi": "08. Banking System (Part 2)", "file_en": "econ_note_08e.pdf", "file_hi": null, "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/08e.pdf", "url_hi": null, "encrypted": true, "category": "Economy", "group": "ECONOMY NOTES" },
+            { "id": "ssc_econ_09", "title_en": "09. Balance of Payment", "title_hi": "09. Balance of Payment", "file_en": "econ_note_09e.pdf", "file_hi": null, "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/09e.pdf", "url_hi": null, "encrypted": true, "category": "Economy", "group": "ECONOMY NOTES" },
+            { "id": "ssc_econ_10", "title_en": "10. Poverty", "title_hi": "10. Poverty", "file_en": "econ_note_10e.pdf", "file_hi": null, "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/10e.pdf", "url_hi": null, "encrypted": true, "category": "Economy", "group": "ECONOMY NOTES" },
+            { "id": "ssc_econ_11", "title_en": "11. Five Year Plans", "title_hi": "11. Five Year Plans", "file_en": "econ_note_11e.pdf", "file_hi": null, "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/11e.pdf", "url_hi": null, "encrypted": true, "category": "Economy", "group": "ECONOMY NOTES" }
+          ],
+          "folder_rules": [
+            { "id": "ssc_notes_econ_auto", "base_path": "general_science/economy/notes", "pattern_en": "{nn}e.pdf", "pattern_hi": null, "start_index": 12, "max_count": 50, "category": "Economy", "group": "ECONOMY NOTES", "title_prefix_en": "Economy Note", "title_prefix_hi": "Economy Note", "encrypted": true },
+            { "id": "ssc_notes_eng", "base_path": "ssc/notes/english", "pattern_en": "{nn}e.pdf", "pattern_hi": null, "start_index": 1, "max_count": 50, "category": "English", "group": "ENGLISH", "title_prefix_en": "English Note", "title_prefix_hi": "English Note", "encrypted": true },
+            { "id": "ssc_notes_math", "base_path": "ssc/notes/maths", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Maths", "group": "MATHEMATICS", "title_prefix_en": "Maths Note", "title_prefix_hi": "गणित नोट्स", "encrypted": true },
+            { "id": "ssc_notes_reas", "base_path": "ssc/notes/reasoning", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Reasoning", "group": "REASONING", "title_prefix_en": "Reasoning Note", "title_prefix_hi": "रीजनिंग नोट्स", "encrypted": true },
+            { "id": "ssc_notes_gk", "base_path": "ssc/notes/gk", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "GK", "group": "GENERAL AWARENESS", "title_prefix_en": "GK Note", "title_prefix_hi": "सामान्य ज्ञान नोट्स", "encrypted": true },
+            { "id": "ssc_notes_comp", "base_path": "ssc/notes/computer", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Computer", "group": "COMPUTER", "title_prefix_en": "Computer Note", "title_prefix_hi": "कम्प्यूटर नोट्स", "encrypted": true }
+          ]
+        },
         {
           "id": "ssc_quizzes",
           "title_en": "Quizzes",
@@ -1745,133 +1772,11 @@
       "subtitle_en": "Economy • History • Polity • Geography",
       "subtitle_hi": "अर्थशास्त्र • इतिहास • राजनीति • भूगोल",
       "subsections": [
-                {
+                        {
           "id": "ncert_economy",
           "title_en": "Economics",
           "title_hi": "Economics (EN)",
-          "categories": ["Topic Notes", "NCERT Notes"],
           "topics": [
-            {
-              "id": "econ_note_01",
-              "title_en": "01. Basics of Economy",
-              "title_hi": "01. Basics of Economy",
-              "file_en": "econ_note_01e.pdf",
-              "file_hi": null,
-              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/01e.pdf",
-              "url_hi": null,
-              "encrypted": true,
-              "group": "ECONOMY NOTES"
-            },
-            {
-              "id": "econ_note_02",
-              "title_en": "02. Microeconomics",
-              "title_hi": "02. Microeconomics",
-              "file_en": "econ_note_02e.pdf",
-              "file_hi": null,
-              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/02e.pdf",
-              "url_hi": null,
-              "encrypted": true,
-              "group": "ECONOMY NOTES"
-            },
-            {
-              "id": "econ_note_03",
-              "title_en": "03. Inflation and Unemployment",
-              "title_hi": "03. Inflation and Unemployment",
-              "file_en": "econ_note_03e.pdf",
-              "file_hi": null,
-              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/03e.pdf",
-              "url_hi": null,
-              "encrypted": true,
-              "group": "ECONOMY NOTES"
-            },
-            {
-              "id": "econ_note_04",
-              "title_en": "04. National Income",
-              "title_hi": "04. National Income",
-              "file_en": "econ_note_04e.pdf",
-              "file_hi": null,
-              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/04e.pdf",
-              "url_hi": null,
-              "encrypted": true,
-              "group": "ECONOMY NOTES"
-            },
-            {
-              "id": "econ_note_05",
-              "title_en": "05. Budget and Taxation",
-              "title_hi": "05. Budget and Taxation",
-              "file_en": "econ_note_05e.pdf",
-              "file_hi": null,
-              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/05e.pdf",
-              "url_hi": null,
-              "encrypted": true,
-              "group": "ECONOMY NOTES"
-            },
-            {
-              "id": "econ_note_06",
-              "title_en": "06. Monetary Policy",
-              "title_hi": "06. Monetary Policy",
-              "file_en": "econ_note_06e.pdf",
-              "file_hi": null,
-              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/06e.pdf",
-              "url_hi": null,
-              "encrypted": true,
-              "group": "ECONOMY NOTES"
-            },
-            {
-              "id": "econ_note_07",
-              "title_en": "07. Banking System (Part 1)",
-              "title_hi": "07. Banking System (Part 1)",
-              "file_en": "econ_note_07e.pdf",
-              "file_hi": null,
-              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/07e.pdf",
-              "url_hi": null,
-              "encrypted": true,
-              "group": "ECONOMY NOTES"
-            },
-            {
-              "id": "econ_note_08",
-              "title_en": "08. Banking System (Part 2)",
-              "title_hi": "08. Banking System (Part 2)",
-              "file_en": "econ_note_08e.pdf",
-              "file_hi": null,
-              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/08e.pdf",
-              "url_hi": null,
-              "encrypted": true,
-              "group": "ECONOMY NOTES"
-            },
-            {
-              "id": "econ_note_09",
-              "title_en": "09. Balance of Payment",
-              "title_hi": "09. Balance of Payment",
-              "file_en": "econ_note_09e.pdf",
-              "file_hi": null,
-              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/09e.pdf",
-              "url_hi": null,
-              "encrypted": true,
-              "group": "ECONOMY NOTES"
-            },
-            {
-              "id": "econ_note_10",
-              "title_en": "10. Poverty",
-              "title_hi": "10. Poverty",
-              "file_en": "econ_note_10e.pdf",
-              "file_hi": null,
-              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/10e.pdf",
-              "url_hi": null,
-              "encrypted": true,
-              "group": "ECONOMY NOTES"
-            },
-            {
-              "id": "econ_note_11",
-              "title_en": "11. Five Year Plans",
-              "title_hi": "11. Five Year Plans",
-              "file_en": "econ_note_11e.pdf",
-              "file_hi": null,
-              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/11e.pdf",
-              "url_hi": null,
-              "encrypted": true,
-              "group": "ECONOMY NOTES"
-            },
             {
               "id": "ncert_econ_01",
               "title_en": "01. Economy: An Introduction",
@@ -2016,20 +1921,7 @@
               "group": "INDIAN ECONOMY"
             }
           ],
-                    "folder_rules": [
-            {
-              "id": "econ_notes_auto",
-              "base_path": "general_science/economy/notes",
-              "pattern_en": "{nn}e.pdf",
-              "pattern_hi": "hindi/{nn}h.pdf",
-              "start_index": 12,
-              "max_count": 50,
-              "category": "Topic Notes",
-              "group": "ECONOMY NOTES",
-              "title_prefix_en": "Economy Note",
-              "title_prefix_hi": "अर्थशास्त्र नोट्स",
-              "encrypted": true
-            },
+                              "folder_rules": [
             {
               "id": "ncert_econ_auto",
               "base_path": "general_science/economy/ncert_notes",
@@ -2037,7 +1929,7 @@
               "pattern_hi": null,
               "start_index": 14,
               "max_count": 50,
-              "category": "NCERT Notes",
+              "category": "",
               "group": "INDIAN ECONOMY",
               "title_prefix_en": "Economy Chapter",
               "title_prefix_hi": "Economy Chapter",
