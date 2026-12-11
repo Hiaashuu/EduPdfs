@@ -1,0 +1,52 @@
+name: Update PDF Manifest
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '**.pdf'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate files_manifest.json
+        run: |
+          python3 - <<'EOF'
+          import json, os
+          from datetime import datetime, timezone
+
+          pdfs = []
+          for root, dirs, files in os.walk('.'):
+              dirs[:] = [d for d in dirs if not d.startswith('.')]
+              for f in files:
+                  if f.lower().endswith('.pdf'):
+                      rel = os.path.relpath(os.path.join(root, f), '.').replace('\\', '/')
+                      pdfs.append(rel)
+
+          pdfs.sort()
+          manifest = {
+              "generated_at": datetime.now(timezone.utc).isoformat(),
+              "files": pdfs
+          }
+          with open('files_manifest.json', 'w', encoding='utf-8') as out:
+              json.dump(manifest, out, ensure_ascii=False, indent=2)
+          EOF
+
+      - name: Commit manifest if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add files_manifest.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update files_manifest.json [skip ci]"
+            git push
+          fi
