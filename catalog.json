@@ -1,12 +1,12 @@
 {
-  "version": 2,
+  "version": 3,
   "sections": [
     {
       "id": "railway_exams",
       "title_en": "Railway Exams",
       "title_hi": "रेलवे परीक्षाएँ",
-      "subtitle_en": "Group D • NTPC • ALP",
-      "subtitle_hi": "ग्रुप D • NTPC • ALP",
+      "subtitle_en": "Group D • NTPC • ALP • Quizzes",
+      "subtitle_hi": "ग्रुप D • NTPC • ALP • क्विज़",
       "subsections": [
         {
           "id": "rrb_group_d",
@@ -1047,7 +1047,7 @@
               "encrypted": true,
               "group": "2025–26 • CURRENT AFFAIRS"
             },
-            {
+                        {
               "id": "gd_ca_20",
               "title_en": "20. Energy Resources",
               "title_hi": "20. ऊर्जा संसाधन",
@@ -1058,19 +1058,179 @@
               "encrypted": true,
               "group": "2025–26 • CURRENT AFFAIRS"
             }
+          ],
+          "folder_rules": [
+            {
+              "id": "gd_phy_auto",
+              "base_path": "railway/GroupD/pyq/2025-2026/generalScience/physics",
+              "pattern_en": "{n}e.pdf",
+              "pattern_hi": "hindi/{n}h.pdf",
+              "start_index": 10,
+              "max_count": 50,
+              "group": "2025–26 • PHYSICS",
+              "title_prefix_en": "Physics Set",
+              "title_prefix_hi": "भौतिकी सेट",
+              "encrypted": true
+            },
+            {
+              "id": "gd_chem_auto",
+              "base_path": "railway/GroupD/pyq/2025-2026/generalScience/chemistry",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 11,
+              "max_count": 50,
+              "group": "2025–26 • CHEMISTRY",
+              "title_prefix_en": "Chemistry Set",
+              "title_prefix_hi": "रसायन सेट",
+              "encrypted": true
+            },
+            {
+              "id": "gd_bio_auto",
+              "base_path": "railway/GroupD/pyq/2025-2026/generalScience/biology",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 12,
+              "max_count": 50,
+              "group": "2025–26 • BIOLOGY",
+              "title_prefix_en": "Biology Set",
+              "title_prefix_hi": "जीव विज्ञान सेट",
+              "encrypted": true
+            },
+            {
+              "id": "gd_math_auto",
+              "base_path": "railway/GroupD/pyq/2025-2026/maths",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 30,
+              "max_count": 50,
+              "group": "2025–26 • MATHEMATICS",
+              "title_prefix_en": "Maths Set",
+              "title_prefix_hi": "गणित सेट",
+              "encrypted": true
+            },
+            {
+              "id": "gd_reas_auto",
+              "base_path": "railway/GroupD/pyq/2025-2026/reasoning",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 17,
+              "max_count": 50,
+              "group": "2025–26 • REASONING",
+              "title_prefix_en": "Reasoning Set",
+              "title_prefix_hi": "रीजनिंग सेट",
+              "encrypted": true
+            },
+            {
+              "id": "gd_ca_auto",
+              "base_path": "railway/GroupD/pyq/2025-2026/currentaffair",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 21,
+              "max_count": 50,
+              "group": "2025–26 • CURRENT AFFAIRS",
+              "title_prefix_en": "Current Affairs Set",
+              "title_prefix_hi": "समसामयिकी सेट",
+              "encrypted": true
+            },
+            {
+              "id": "gd_notes_auto",
+              "base_path": "railway/GroupD/notes",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "group": "NOTES",
+              "title_prefix_en": "Group D Note",
+              "title_prefix_hi": "ग्रुप D नोट्स",
+              "encrypted": true
+            }
           ]
         },
         {
           "id": "rrb_ntpc",
           "title_en": "NTPC",
           "title_hi": "NTPC",
-          "topics": []
+          "topics": [],
+          "folder_rules": [
+            {
+              "id": "rrb_ntpc_pyq",
+              "base_path": "railway/NTPC/pyq",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "group": "PYQ",
+              "title_prefix_en": "NTPC PYQ",
+              "title_prefix_hi": "NTPC PYQ",
+              "encrypted": true
+            },
+            {
+              "id": "rrb_ntpc_notes",
+              "base_path": "railway/NTPC/notes",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "group": "NOTES",
+              "title_prefix_en": "NTPC Note",
+              "title_prefix_hi": "NTPC नोट्स",
+              "encrypted": true
+            }
+          ]
         },
         {
           "id": "rrb_alp",
           "title_en": "ALP & Tech",
           "title_hi": "ALP / टेक",
-          "topics": []
+          "topics": [],
+          "folder_rules": [
+            {
+              "id": "rrb_alp_pyq",
+              "base_path": "railway/ALP/pyq",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "group": "PYQ",
+              "title_prefix_en": "ALP PYQ",
+              "title_prefix_hi": "ALP PYQ",
+              "encrypted": true
+            },
+            {
+              "id": "rrb_alp_notes",
+              "base_path": "railway/ALP/notes",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "group": "NOTES",
+              "title_prefix_en": "ALP Note",
+              "title_prefix_hi": "ALP नोट्स",
+              "encrypted": true
+            }
+          ]
+        },
+        {
+          "id": "rrb_quizzes",
+          "title_en": "Quizzes",
+          "title_hi": "क्विज़",
+          "topics": [],
+          "quiz_routes": [
+            {
+              "route": "pyq_tests",
+              "title_en": "Railway PYQ Mock Tests",
+              "title_hi": "रेलवे PYQ मॉक टेस्ट",
+              "subtitle_en": "Year-wise & shift-wise practice tests",
+              "subtitle_hi": "वर्षवार और शिफ्टवार अभ्यास टेस्ट"
+            },
+            {
+              "route": "chapter_quizzes",
+              "title_en": "Chapter-Wise Quizzes",
+              "title_hi": "अध्यायवार क्विज़",
+              "subtitle_en": "Bilingual topic-wise MCQ sets",
+              "subtitle_hi": "द्विभाषी अध्यायवार MCQ सेट"
+            }
+          ]
         }
       ]
     },
@@ -1078,26 +1238,292 @@
       "id": "ssc_exams",
       "title_en": "SSC Exams",
       "title_hi": "SSC परीक्षाएँ",
-      "subtitle_en": "CGL • CHSL • MTS & GD",
-      "subtitle_hi": "CGL • CHSL • MTS एवं GD",
+      "subtitle_en": "CGL • CHSL • MTS • Notes • Quizzes",
+      "subtitle_hi": "CGL • CHSL • MTS • नोट्स • क्विज़",
       "subsections": [
         {
           "id": "ssc_cgl",
           "title_en": "SSC CGL",
           "title_hi": "SSC CGL",
-          "topics": []
+          "topics": [
+            {
+              "id": "ssc_econ_01",
+              "title_en": "01. Basics of Economy",
+              "title_hi": "01. Basics of Economy",
+              "file_en": "econ_note_01e.pdf",
+              "file_hi": null,
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/01e.pdf",
+              "url_hi": null,
+              "encrypted": true,
+              "group": "ECONOMY NOTES"
+            },
+            {
+              "id": "ssc_econ_02",
+              "title_en": "02. Microeconomics",
+              "title_hi": "02. Microeconomics",
+              "file_en": "econ_note_02e.pdf",
+              "file_hi": null,
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/02e.pdf",
+              "url_hi": null,
+              "encrypted": true,
+              "group": "ECONOMY NOTES"
+            },
+            {
+              "id": "ssc_econ_03",
+              "title_en": "03. Inflation and Unemployment",
+              "title_hi": "03. Inflation and Unemployment",
+              "file_en": "econ_note_03e.pdf",
+              "file_hi": null,
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/03e.pdf",
+              "url_hi": null,
+              "encrypted": true,
+              "group": "ECONOMY NOTES"
+            },
+            {
+              "id": "ssc_econ_04",
+              "title_en": "04. National Income",
+              "title_hi": "04. National Income",
+              "file_en": "econ_note_04e.pdf",
+              "file_hi": null,
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/04e.pdf",
+              "url_hi": null,
+              "encrypted": true,
+              "group": "ECONOMY NOTES"
+            },
+            {
+              "id": "ssc_econ_05",
+              "title_en": "05. Budget and Taxation",
+              "title_hi": "05. Budget and Taxation",
+              "file_en": "econ_note_05e.pdf",
+              "file_hi": null,
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/05e.pdf",
+              "url_hi": null,
+              "encrypted": true,
+              "group": "ECONOMY NOTES"
+            },
+            {
+              "id": "ssc_econ_06",
+              "title_en": "06. Monetary Policy",
+              "title_hi": "06. Monetary Policy",
+              "file_en": "econ_note_06e.pdf",
+              "file_hi": null,
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/06e.pdf",
+              "url_hi": null,
+              "encrypted": true,
+              "group": "ECONOMY NOTES"
+            },
+            {
+              "id": "ssc_econ_07",
+              "title_en": "07. Banking System (Part 1)",
+              "title_hi": "07. Banking System (Part 1)",
+              "file_en": "econ_note_07e.pdf",
+              "file_hi": null,
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/07e.pdf",
+              "url_hi": null,
+              "encrypted": true,
+              "group": "ECONOMY NOTES"
+            },
+            {
+              "id": "ssc_econ_08",
+              "title_en": "08. Banking System (Part 2)",
+              "title_hi": "08. Banking System (Part 2)",
+              "file_en": "econ_note_08e.pdf",
+              "file_hi": null,
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/08e.pdf",
+              "url_hi": null,
+              "encrypted": true,
+              "group": "ECONOMY NOTES"
+            },
+            {
+              "id": "ssc_econ_09",
+              "title_en": "09. Balance of Payment",
+              "title_hi": "09. Balance of Payment",
+              "file_en": "econ_note_09e.pdf",
+              "file_hi": null,
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/09e.pdf",
+              "url_hi": null,
+              "encrypted": true,
+              "group": "ECONOMY NOTES"
+            },
+            {
+              "id": "ssc_econ_10",
+              "title_en": "10. Poverty",
+              "title_hi": "10. Poverty",
+              "file_en": "econ_note_10e.pdf",
+              "file_hi": null,
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/10e.pdf",
+              "url_hi": null,
+              "encrypted": true,
+              "group": "ECONOMY NOTES"
+            },
+            {
+              "id": "ssc_econ_11",
+              "title_en": "11. Five Year Plans",
+              "title_hi": "11. Five Year Plans",
+              "file_en": "econ_note_11e.pdf",
+              "file_hi": null,
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/11e.pdf",
+              "url_hi": null,
+              "encrypted": true,
+              "group": "ECONOMY NOTES"
+            }
+          ],
+          "folder_rules": [
+            {
+              "id": "ssc_cgl_pyq",
+              "base_path": "ssc/cgl/pyq",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "group": "PYQ",
+              "title_prefix_en": "CGL PYQ",
+              "title_prefix_hi": "CGL PYQ",
+              "encrypted": true
+            },
+            {
+              "id": "ssc_cgl_notes",
+              "base_path": "ssc/cgl/notes",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "group": "NOTES",
+              "title_prefix_en": "CGL Note",
+              "title_prefix_hi": "CGL नोट्स",
+              "encrypted": true
+            },
+            {
+              "id": "ssc_econ_auto",
+              "base_path": "general_science/economy/notes",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 12,
+              "max_count": 50,
+              "group": "ECONOMY NOTES",
+              "title_prefix_en": "Economy Note",
+              "title_prefix_hi": "अर्थशास्त्र नोट्स",
+              "encrypted": true
+            }
+          ]
         },
         {
           "id": "ssc_chsl",
           "title_en": "SSC CHSL",
           "title_hi": "SSC CHSL",
-          "topics": []
+          "topics": [],
+          "folder_rules": [
+            {
+              "id": "ssc_chsl_pyq",
+              "base_path": "ssc/chsl/pyq",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "group": "PYQ",
+              "title_prefix_en": "CHSL PYQ",
+              "title_prefix_hi": "CHSL PYQ",
+              "encrypted": true
+            },
+            {
+              "id": "ssc_chsl_notes",
+              "base_path": "ssc/chsl/notes",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "group": "NOTES",
+              "title_prefix_en": "CHSL Note",
+              "title_prefix_hi": "CHSL नोट्स",
+              "encrypted": true
+            }
+          ]
         },
         {
           "id": "ssc_mts",
           "title_en": "MTS & GD",
           "title_hi": "MTS एवं GD",
-          "topics": []
+          "topics": [],
+          "folder_rules": [
+            {
+              "id": "ssc_mts_pyq",
+              "base_path": "ssc/mts/pyq",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "group": "PYQ",
+              "title_prefix_en": "MTS & GD PYQ",
+              "title_prefix_hi": "MTS एवं GD PYQ",
+              "encrypted": true
+            },
+            {
+              "id": "ssc_mts_notes",
+              "base_path": "ssc/mts/notes",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "group": "NOTES",
+              "title_prefix_en": "MTS & GD Note",
+              "title_prefix_hi": "MTS एवं GD नोट्स",
+              "encrypted": true
+            }
+          ]
+        },
+        {
+          "id": "ssc_notes",
+          "title_en": "Notes",
+          "title_hi": "नोट्स",
+          "topics": [],
+          "folder_rules": [
+            {
+              "id": "ssc_all_notes",
+              "base_path": "ssc/notes",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "group": "SSC NOTES",
+              "title_prefix_en": "SSC Note",
+              "title_prefix_hi": "SSC नोट्स",
+              "encrypted": true
+            },
+            {
+              "id": "ssc_notes_econ",
+              "base_path": "general_science/economy/notes",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "group": "ECONOMY NOTES",
+              "title_prefix_en": "Economy Note",
+              "title_prefix_hi": "अर्थशास्त्र नोट्स",
+              "encrypted": true
+            }
+          ]
+        },
+        {
+          "id": "ssc_quizzes",
+          "title_en": "Quizzes",
+          "title_hi": "क्विज़",
+          "topics": [],
+          "quiz_routes": [
+            {
+              "route": "pyq_tests",
+              "title_en": "SSC PYQ Mock Tests",
+              "title_hi": "SSC PYQ मॉक टेस्ट",
+              "subtitle_en": "Official SSC year-wise & shift-wise tests",
+              "subtitle_hi": "आधिकारिक SSC वर्षवार और शिफ्टवार टेस्ट"
+            },
+            {
+              "route": "chapter_quizzes",
+              "title_en": "Chapter-Wise Quizzes",
+              "title_hi": "अध्यायवार क्विज़",
+              "subtitle_en": "Polity, History, Geography & Science MCQs",
+              "subtitle_hi": "राजनीति, इतिहास, भूगोल और विज्ञान MCQ"
+            }
+          ]
         }
       ]
     },
@@ -1456,7 +1882,7 @@
           "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/hindi/35h.pdf",
           "encrypted": true
         },
-        {
+                {
           "id": "ca_35e",
           "title_en": "35. Current Affairs MCQs",
           "title_hi": "36. करेंट अफेयर्स वस्तुनिष्ठ प्रश्न (MCQs)",
@@ -1467,8 +1893,34 @@
           "encrypted": true
         }
       ],
-      "subtitle_en": "Dec 2026 Latest • 35 Topics",
-      "subtitle_hi": "दिसंबर 2026 • 35 टॉपिक्स"
+      "folder_rules": [
+        {
+          "id": "ca_auto_en",
+          "base_path": "current",
+          "pattern_en": "{nn}e.pdf",
+          "pattern_hi": null,
+          "start_index": 36,
+          "max_count": 50,
+          "group": "",
+          "title_prefix_en": "Current Affairs",
+          "title_prefix_hi": "करेंट अफेयर्स",
+          "encrypted": true
+        },
+        {
+          "id": "ca_auto_hi",
+          "base_path": "current",
+          "pattern_en": "hindi/{nn}h.pdf",
+          "pattern_hi": "hindi/{nn}h.pdf",
+          "start_index": 37,
+          "max_count": 50,
+          "group": "",
+          "title_prefix_en": "",
+          "title_prefix_hi": "करेंट अफेयर्स",
+          "encrypted": true
+        }
+      ],
+      "subtitle_en": "Dec 2026 Latest • 35+ Topics",
+      "subtitle_hi": "दिसंबर 2026 • 36+ टॉपिक्स"
     },
     {
       "id": "static_gk",
@@ -1567,7 +2019,7 @@
           "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/Static/oneLiner/hindi/09h.pdf",
           "encrypted": true
         },
-        {
+                {
           "id": "static_10",
           "title_en": "10. State General Knowledge",
           "title_hi": "10. राज्य सामान्य ज्ञान",
@@ -1575,6 +2027,20 @@
           "file_hi": "static_10h.pdf",
           "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/Static/oneLiner/10e.pdf",
           "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/Static/oneLiner/hindi/10h.pdf",
+          "encrypted": true
+        }
+      ],
+      "folder_rules": [
+        {
+          "id": "static_auto",
+          "base_path": "Static/oneLiner",
+          "pattern_en": "{nn}e.pdf",
+          "pattern_hi": "hindi/{nn}h.pdf",
+          "start_index": 11,
+          "max_count": 50,
+          "group": "",
+          "title_prefix_en": "Static GK",
+          "title_prefix_hi": "स्टैटिक GK",
           "encrypted": true
         }
       ]
@@ -1844,7 +2310,7 @@
               "encrypted": true,
               "group": "INDIAN ECONOMY"
             },
-            {
+                        {
               "id": "ncert_econ_13",
               "title_en": "13. Appendix",
               "title_hi": "13. Appendix",
@@ -1854,6 +2320,32 @@
               "url_hi": null,
               "encrypted": true,
               "group": "INDIAN ECONOMY"
+            }
+          ],
+          "folder_rules": [
+            {
+              "id": "econ_notes_auto",
+              "base_path": "general_science/economy/notes",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 12,
+              "max_count": 50,
+              "group": "ECONOMY NOTES",
+              "title_prefix_en": "Economy Note",
+              "title_prefix_hi": "अर्थशास्त्र नोट्स",
+              "encrypted": true
+            },
+            {
+              "id": "ncert_econ_auto",
+              "base_path": "general_science/economy/ncert_notes",
+              "pattern_en": "{nn}.pdf",
+              "pattern_hi": null,
+              "start_index": 14,
+              "max_count": 50,
+              "group": "INDIAN ECONOMY",
+              "title_prefix_en": "Economy Chapter",
+              "title_prefix_hi": "Economy Chapter",
+              "encrypted": true
             }
           ]
         },
@@ -2280,7 +2772,7 @@
               "encrypted": true,
               "group": "ART AND CULTURE"
             },
-            {
+                        {
               "id": "ncert_hist_39",
               "title_en": "39. Appendix",
               "title_hi": "39. Appendix",
@@ -2290,6 +2782,20 @@
               "url_hi": null,
               "encrypted": true,
               "group": "ART AND CULTURE"
+            }
+          ],
+          "folder_rules": [
+            {
+              "id": "ncert_hist_auto",
+              "base_path": "general_science/history/ncert_notes",
+              "pattern_en": "{nn}.pdf",
+              "pattern_hi": null,
+              "start_index": 40,
+              "max_count": 50,
+              "group": "ART AND CULTURE",
+              "title_prefix_en": "History Chapter",
+              "title_prefix_hi": "History Chapter",
+              "encrypted": true
             }
           ]
         },
@@ -2573,7 +3079,7 @@
               "encrypted": true,
               "group": "INDIAN POLITY AND GOVERNANCE"
             },
-            {
+                        {
               "id": "ncert_pol_26",
               "title_en": "26. Appendix",
               "title_hi": "26. Appendix",
@@ -2583,6 +3089,20 @@
               "url_hi": null,
               "encrypted": true,
               "group": "INDIAN POLITY AND GOVERNANCE"
+            }
+          ],
+          "folder_rules": [
+            {
+              "id": "ncert_pol_auto",
+              "base_path": "general_science/polity/ncert_notes",
+              "pattern_en": "{nn}.pdf",
+              "pattern_hi": null,
+              "start_index": 27,
+              "max_count": 50,
+              "group": "INDIAN POLITY AND GOVERNANCE",
+              "title_prefix_en": "Polity Chapter",
+              "title_prefix_hi": "Polity Chapter",
+              "encrypted": true
             }
           ]
         },
@@ -2965,7 +3485,7 @@
               "encrypted": true,
               "group": "ENVIRONMENT AND ECOLOGY"
             },
-            {
+                        {
               "id": "ncert_geo_35",
               "title_en": "35. Appendix",
               "title_hi": "35. Appendix",
@@ -2975,6 +3495,20 @@
               "url_hi": null,
               "encrypted": true,
               "group": "ENVIRONMENT AND ECOLOGY"
+            }
+          ],
+          "folder_rules": [
+            {
+              "id": "ncert_geo_auto",
+              "base_path": "general_science/geography/ncert_notes",
+              "pattern_en": "{nn}.pdf",
+              "pattern_hi": null,
+              "start_index": 36,
+              "max_count": 50,
+              "group": "ENVIRONMENT AND ECOLOGY",
+              "title_prefix_en": "Geography Chapter",
+              "title_prefix_hi": "Geography Chapter",
+              "encrypted": true
             }
           ]
         }
@@ -3162,12 +3696,34 @@
               "file_hi": "17hi.pdf",
               "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/17hi.pdf"
             },
-            {
+                        {
               "id": "comp_18",
               "title_en": "18. Glossary",
               "title_hi": "18. Glossary",
               "file_en": "18.pdf",
               "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/18.pdf",
+              "encrypted": true
+            },
+            {
+              "id": "comp_19",
+              "title_en": "19. Computer Practice & Appendix",
+              "title_hi": "19. Computer Practice & Appendix",
+              "file_en": "19.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/19.pdf",
+              "encrypted": true
+            }
+          ],
+          "folder_rules": [
+            {
+              "id": "comp_auto",
+              "base_path": "computer",
+              "pattern_en": "{nn}.pdf",
+              "pattern_hi": "{nn}hi.pdf",
+              "start_index": 20,
+              "max_count": 50,
+              "group": "",
+              "title_prefix_en": "Computer Chapter",
+              "title_prefix_hi": "कम्प्यूटर अध्याय",
               "encrypted": true
             }
           ]
@@ -3485,7 +4041,7 @@
               "encrypted": true,
               "group": "SECTION C — NONVERBAL REASONING"
             },
-            {
+                        {
               "id": "reas_29",
               "title_en": "29. Rule Detection",
               "title_hi": "29. Rule Detection",
@@ -3495,6 +4051,20 @@
               "url_hi": null,
               "encrypted": true,
               "group": "SECTION C — NONVERBAL REASONING"
+            }
+          ],
+          "folder_rules": [
+            {
+              "id": "reas_auto",
+              "base_path": "books/reasoning",
+              "pattern_en": "{nn}.pdf",
+              "pattern_hi": null,
+              "start_index": 30,
+              "max_count": 50,
+              "group": "SECTION C — NONVERBAL REASONING",
+              "title_prefix_en": "Reasoning Chapter",
+              "title_prefix_hi": "Reasoning Chapter",
+              "encrypted": true
             }
           ]
         }
@@ -3511,19 +4081,130 @@
           "id": "gs_physics",
           "title_en": "Physics",
           "title_hi": "भौतिक विज्ञान",
-          "topics": []
+          "topics": [
+            { "id": "gs_phy_1", "title_en": "1. Motion", "title_hi": "1. गति (Motion)", "file_en": "gd_phy_1e.pdf", "file_hi": "gd_phy_1h.pdf", "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/physics/1e.pdf", "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/physics/hindi/1h.pdf", "encrypted": true, "group": "PYQ • PHYSICS" },
+            { "id": "gs_phy_2", "title_en": "2. Work, Energy & Power", "title_hi": "2. कार्य, ऊर्जा या शक्ति", "file_en": "gd_phy_2e.pdf", "file_hi": "gd_phy_2h.pdf", "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/physics/2e.pdf", "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/physics/hindi/2h.pdf", "encrypted": true, "group": "PYQ • PHYSICS" },
+            { "id": "gs_phy_3", "title_en": "3. Force & Laws of Motion", "title_hi": "3. बल और गति के नियम", "file_en": "gd_phy_3e.pdf", "file_hi": "gd_phy_3h.pdf", "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/physics/3e.pdf", "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/physics/hindi/3h.pdf", "encrypted": true, "group": "PYQ • PHYSICS" },
+            { "id": "gs_phy_4", "title_en": "4. Sound", "title_hi": "4. ध्वनि (Sound)", "file_en": "gd_phy_4e.pdf", "file_hi": "gd_phy_4h.pdf", "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/physics/4e.pdf", "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/physics/hindi/4h.pdf", "encrypted": true, "group": "PYQ • PHYSICS" },
+            { "id": "gs_phy_5", "title_en": "5. Light (Optics)", "title_hi": "5. प्रकाश / प्रकाशिकी", "file_en": "gd_phy_5e.pdf", "file_hi": "gd_phy_5h.pdf", "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/physics/5e.pdf", "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/physics/hindi/5h.pdf", "encrypted": true, "group": "PYQ • PHYSICS" },
+            { "id": "gs_phy_6", "title_en": "6. Electricity", "title_hi": "6. विद्युत (Electricity)", "file_en": "gd_phy_6e.pdf", "file_hi": "gd_phy_6h.pdf", "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/physics/6e.pdf", "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/physics/hindi/6h.pdf", "encrypted": true, "group": "PYQ • PHYSICS" },
+            { "id": "gs_phy_7", "title_en": "7. Gravitation", "title_hi": "7. गुरुत्वाकर्षण", "file_en": "gd_phy_7e.pdf", "file_hi": "gd_phy_7h.pdf", "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/physics/7e.pdf", "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/physics/hindi/7h.pdf", "encrypted": true, "group": "PYQ • PHYSICS" },
+            { "id": "gs_phy_8", "title_en": "8. Miscellaneous", "title_hi": "8. विविध (Physics)", "file_en": "gd_phy_8e.pdf", "file_hi": "gd_phy_8h.pdf", "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/physics/8e.pdf", "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/physics/hindi/8h.pdf", "encrypted": true, "group": "PYQ • PHYSICS" },
+            { "id": "gs_phy_9", "title_en": "9. Fluids", "title_hi": "9. तरल पदार्थ / द्रव", "file_en": "gd_phy_9e.pdf", "file_hi": "gd_phy_9h.pdf", "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/physics/9e.pdf", "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/physics/hindi/9h.pdf", "encrypted": true, "group": "PYQ • PHYSICS" }
+          ],
+          "folder_rules": [
+            {
+              "id": "gs_phy_notes",
+              "base_path": "general_science/physics",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "group": "PHYSICS NOTES",
+              "title_prefix_en": "Physics Note",
+              "title_prefix_hi": "भौतिकी नोट्स",
+              "encrypted": true
+            },
+            {
+              "id": "gs_phy_pyq_auto",
+              "base_path": "railway/GroupD/pyq/2025-2026/generalScience/physics",
+              "pattern_en": "{n}e.pdf",
+              "pattern_hi": "hindi/{n}h.pdf",
+              "start_index": 10,
+              "max_count": 50,
+              "group": "PYQ • PHYSICS",
+              "title_prefix_en": "Physics Set",
+              "title_prefix_hi": "भौतिकी सेट",
+              "encrypted": true
+            }
+          ]
         },
         {
           "id": "gs_chemistry",
           "title_en": "Chemistry",
           "title_hi": "रसायन विज्ञान",
-          "topics": []
+          "topics": [
+            { "id": "gs_chem_01", "title_en": "1. Miscellaneous", "title_hi": "1. विविध (Chemistry)", "file_en": "gd_chem_01e.pdf", "file_hi": "gd_chem_01h.pdf", "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/chemistry/01e.pdf", "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/chemistry/hindi/01h.pdf", "encrypted": true, "group": "PYQ • CHEMISTRY" },
+            { "id": "gs_chem_02", "title_en": "2. Chemical Reactions", "title_hi": "2. रासायनिक अभिक्रियाएं", "file_en": "gd_chem_02e.pdf", "file_hi": "gd_chem_02h.pdf", "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/chemistry/02e.pdf", "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/chemistry/hindi/02h.pdf", "encrypted": true, "group": "PYQ • CHEMISTRY" },
+            { "id": "gs_chem_03", "title_en": "3. Atoms & Molecules", "title_hi": "3. परमाणु और अणु", "file_en": "gd_chem_03e.pdf", "file_hi": "gd_chem_03h.pdf", "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/chemistry/03e.pdf", "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/chemistry/hindi/03h.pdf", "encrypted": true, "group": "PYQ • CHEMISTRY" },
+            { "id": "gs_chem_04", "title_en": "4. Atomic Structure", "title_hi": "4. परमाणु संरचना", "file_en": "gd_chem_04e.pdf", "file_hi": "gd_chem_04h.pdf", "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/chemistry/04e.pdf", "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/chemistry/hindi/04h.pdf", "encrypted": true, "group": "PYQ • CHEMISTRY" },
+            { "id": "gs_chem_05", "title_en": "5. Carbon & Its Compounds", "title_hi": "5. कार्बन और उसके यौगिक", "file_en": "gd_chem_05e.pdf", "file_hi": "gd_chem_05h.pdf", "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/chemistry/05e.pdf", "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/chemistry/hindi/05h.pdf", "encrypted": true, "group": "PYQ • CHEMISTRY" },
+            { "id": "gs_chem_06", "title_en": "6. States of Matter", "title_hi": "6. पदार्थ की अवस्थाएं", "file_en": "gd_chem_06e.pdf", "file_hi": "gd_chem_06h.pdf", "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/chemistry/06e.pdf", "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/chemistry/hindi/06h.pdf", "encrypted": true, "group": "PYQ • CHEMISTRY" },
+            { "id": "gs_chem_07", "title_en": "7. Metals & Non-Metals", "title_hi": "7. धातु और अधातु", "file_en": "gd_chem_07e.pdf", "file_hi": "gd_chem_07h.pdf", "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/chemistry/07e.pdf", "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/chemistry/hindi/07h.pdf", "encrypted": true, "group": "PYQ • CHEMISTRY" },
+            { "id": "gs_chem_08", "title_en": "8. Acids, Bases & Salts", "title_hi": "8. अम्ल, क्षार या लवण", "file_en": "gd_chem_08e.pdf", "file_hi": "gd_chem_08h.pdf", "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/chemistry/08e.pdf", "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/chemistry/hindi/08h.pdf", "encrypted": true, "group": "PYQ • CHEMISTRY" },
+            { "id": "gs_chem_09", "title_en": "9. Environment & Pollution", "title_hi": "9. पर्यावरण और प्रदूषण", "file_en": "gd_chem_09e.pdf", "file_hi": "gd_chem_09h.pdf", "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/chemistry/09e.pdf", "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/chemistry/hindi/09h.pdf", "encrypted": true, "group": "PYQ • CHEMISTRY" },
+            { "id": "gs_chem_10", "title_en": "10. Periodic Table", "title_hi": "10. आवर्त सारणी", "file_en": "gd_chem_10e.pdf", "file_hi": "gd_chem_10h.pdf", "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/chemistry/10e.pdf", "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/chemistry/hindi/10h.pdf", "encrypted": true, "group": "PYQ • CHEMISTRY" }
+          ],
+          "folder_rules": [
+            {
+              "id": "gs_chem_notes",
+              "base_path": "general_science/chemistry",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "group": "CHEMISTRY NOTES",
+              "title_prefix_en": "Chemistry Note",
+              "title_prefix_hi": "रसायन नोट्स",
+              "encrypted": true
+            },
+            {
+              "id": "gs_chem_pyq_auto",
+              "base_path": "railway/GroupD/pyq/2025-2026/generalScience/chemistry",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 11,
+              "max_count": 50,
+              "group": "PYQ • CHEMISTRY",
+              "title_prefix_en": "Chemistry Set",
+              "title_prefix_hi": "रसायन सेट",
+              "encrypted": true
+            }
+          ]
         },
         {
           "id": "gs_biology",
           "title_en": "Biology",
           "title_hi": "जीव विज्ञान",
-          "topics": []
+          "topics": [
+            { "id": "gs_bio_01", "title_en": "1. Miscellaneous", "title_hi": "1. विविध (Biology)", "file_en": "gd_bio_01e.pdf", "file_hi": "gd_bio_01h.pdf", "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/biology/01e.pdf", "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/biology/hindi/01h.pdf", "encrypted": true, "group": "PYQ • BIOLOGY" },
+            { "id": "gs_bio_02", "title_en": "2. Nutrition in Plants (Ecology & Food Chain)", "title_hi": "2. पादपों में पोषण", "file_en": "gd_bio_02e.pdf", "file_hi": "gd_bio_02h.pdf", "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/biology/02e.pdf", "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/biology/hindi/02h.pdf", "encrypted": true, "group": "PYQ • BIOLOGY" },
+            { "id": "gs_bio_03", "title_en": "3. Respiration", "title_hi": "3. श्वसन", "file_en": "gd_bio_03e.pdf", "file_hi": "gd_bio_03h.pdf", "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/biology/03e.pdf", "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/biology/hindi/03h.pdf", "encrypted": true, "group": "PYQ • BIOLOGY" },
+            { "id": "gs_bio_04", "title_en": "4. Control & Coordination (Nervous System)", "title_hi": "4. नियंत्रण एवं समन्वय (तंत्रिका तंत्र)", "file_en": "gd_bio_04e.pdf", "file_hi": "gd_bio_04h.pdf", "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/biology/04e.pdf", "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/biology/hindi/04h.pdf", "encrypted": true, "group": "PYQ • BIOLOGY" },
+            { "id": "gs_bio_05", "title_en": "5. Cell", "title_hi": "5. कोशिका", "file_en": "gd_bio_05e.pdf", "file_hi": "gd_bio_05h.pdf", "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/biology/05e.pdf", "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/biology/hindi/05h.pdf", "encrypted": true, "group": "PYQ • BIOLOGY" },
+            { "id": "gs_bio_06", "title_en": "6. Human Diseases & Health", "title_hi": "6. मानव रोग एवं स्वास्थ्य", "file_en": "gd_bio_06e.pdf", "file_hi": "gd_bio_06h.pdf", "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/biology/06e.pdf", "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/biology/hindi/06h.pdf", "encrypted": true, "group": "PYQ • BIOLOGY" },
+            { "id": "gs_bio_07", "title_en": "7. Excretory System", "title_hi": "7. उत्सर्जन तंत्र", "file_en": "gd_bio_07e.pdf", "file_hi": "gd_bio_07h.pdf", "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/biology/07e.pdf", "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/biology/hindi/07h.pdf", "encrypted": true, "group": "PYQ • BIOLOGY" },
+            { "id": "gs_bio_08", "title_en": "8. Skeletal & Muscular System", "title_hi": "8. कंकाल एवं पेशीय तंत्र", "file_en": "gd_bio_08e.pdf", "file_hi": "gd_bio_08h.pdf", "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/biology/08e.pdf", "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/biology/hindi/08h.pdf", "encrypted": true, "group": "PYQ • BIOLOGY" },
+            { "id": "gs_bio_09", "title_en": "9. Digestive System", "title_hi": "9. पाचन तंत्र", "file_en": "gd_bio_09e.pdf", "file_hi": "gd_bio_09h.pdf", "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/biology/09e.pdf", "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/biology/hindi/09h.pdf", "encrypted": true, "group": "PYQ • BIOLOGY" },
+            { "id": "gs_bio_10", "title_en": "10. Heredity & Genetics", "title_hi": "10. आनुवंशिकता एवं आनुवंशिकी", "file_en": "gd_bio_10e.pdf", "file_hi": "gd_bio_10h.pdf", "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/biology/10e.pdf", "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/biology/hindi/10h.pdf", "encrypted": true, "group": "PYQ • BIOLOGY" },
+            { "id": "gs_bio_11", "title_en": "11. Endocrine System", "title_hi": "11. अंतःस्रावी तंत्र", "file_en": "gd_bio_11e.pdf", "file_hi": "gd_bio_11h.pdf", "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/biology/11e.pdf", "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/GroupD/pyq/2025-2026/generalScience/biology/hindi/11h.pdf", "encrypted": true, "group": "PYQ • BIOLOGY" }
+          ],
+          "folder_rules": [
+            {
+              "id": "gs_bio_notes",
+              "base_path": "general_science/biology",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "group": "BIOLOGY NOTES",
+              "title_prefix_en": "Biology Note",
+              "title_prefix_hi": "जीव विज्ञान नोट्स",
+              "encrypted": true
+            },
+            {
+              "id": "gs_bio_pyq_auto",
+              "base_path": "railway/GroupD/pyq/2025-2026/generalScience/biology",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 12,
+              "max_count": 50,
+              "group": "PYQ • BIOLOGY",
+              "title_prefix_en": "Biology Set",
+              "title_prefix_hi": "जीव विज्ञान सेट",
+              "encrypted": true
+            }
+          ]
         }
       ]
     }
