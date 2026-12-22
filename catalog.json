@@ -1,12 +1,12 @@
 {
-  "version": 6,
+  "version": 7,
   "sections": [
     {
       "id": "railway_exams",
       "title_en": "Railway Exams",
       "title_hi": "रेलवे परीक्षाएँ",
-      "subtitle_en": "Group D • NTPC • ALP • Quizzes",
-      "subtitle_hi": "ग्रुप D • NTPC • ALP • क्विज़",
+      "subtitle_en": "Group D • Topic-Wise PYQs (2025–26)",
+      "subtitle_hi": "ग्रुप D • विषयवार PYQ (2025–26)",
       "subsections": [
         {
           "id": "rrb_group_d",
@@ -1047,7 +1047,7 @@
               "encrypted": true,
               "group": "2025–26 • CURRENT AFFAIRS"
             },
-                        {
+            {
               "id": "gd_ca_20",
               "title_en": "20. Energy Resources",
               "title_hi": "20. ऊर्जा संसाधन",
@@ -1059,189 +1059,202 @@
               "group": "2025–26 • CURRENT AFFAIRS"
             }
           ],
-                    "categories": ["PYQ", "Notes", "Practice"],
-          "folder_rules": [
-            { "id": "gd_phy_auto", "base_path": "railway/GroupD/pyq/2025-2026/generalScience/physics", "pattern_en": "{n}e.pdf", "pattern_hi": "hindi/{n}h.pdf", "start_index": 10, "max_count": 50, "category": "PYQ", "group": "PHYSICS", "title_prefix_en": "Physics Set", "title_prefix_hi": "भौतिकी सेट", "year": "2025–26", "encrypted": true },
-            { "id": "gd_chem_auto", "base_path": "railway/GroupD/pyq/2025-2026/generalScience/chemistry", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 11, "max_count": 50, "category": "PYQ", "group": "CHEMISTRY", "title_prefix_en": "Chemistry Set", "title_prefix_hi": "रसायन सेट", "year": "2025–26", "encrypted": true },
-            { "id": "gd_bio_auto", "base_path": "railway/GroupD/pyq/2025-2026/generalScience/biology", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 12, "max_count": 50, "category": "PYQ", "group": "BIOLOGY", "title_prefix_en": "Biology Set", "title_prefix_hi": "जीव विज्ञान सेट", "year": "2025–26", "encrypted": true },
-            { "id": "gd_math_auto", "base_path": "railway/GroupD/pyq/2025-2026/maths", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 30, "max_count": 50, "category": "PYQ", "group": "MATHEMATICS", "title_prefix_en": "Maths Set", "title_prefix_hi": "गणित सेट", "year": "2025–26", "encrypted": true },
-            { "id": "gd_reas_auto", "base_path": "railway/GroupD/pyq/2025-2026/reasoning", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 17, "max_count": 50, "category": "PYQ", "group": "REASONING", "title_prefix_en": "Reasoning Set", "title_prefix_hi": "रीजनिंग सेट", "year": "2025–26", "encrypted": true },
-            { "id": "gd_ca_auto", "base_path": "railway/GroupD/pyq/2025-2026/currentaffair", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 21, "max_count": 50, "category": "PYQ", "group": "CURRENT AFFAIRS", "title_prefix_en": "Current Affairs Set", "title_prefix_hi": "समसामयिकी सेट", "year": "2025–26", "encrypted": true },
-            { "id": "gd_pyq_2026", "base_path": "railway/GroupD/pyq/2026", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "PYQ", "group": "GROUP D PYQ", "title_prefix_en": "Group D PYQ", "title_prefix_hi": "ग्रुप D PYQ", "year": "2026", "encrypted": true },
-            { "id": "gd_pyq_2025", "base_path": "railway/GroupD/pyq/2025", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "PYQ", "group": "GROUP D PYQ", "title_prefix_en": "Group D PYQ", "title_prefix_hi": "ग्रुप D PYQ", "year": "2025", "encrypted": true },
-            { "id": "gd_pyq_2024", "base_path": "railway/GroupD/pyq/2024", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "PYQ", "group": "GROUP D PYQ", "title_prefix_en": "Group D PYQ", "title_prefix_hi": "ग्रुप D PYQ", "year": "2024", "encrypted": true },
-            { "id": "gd_notes_sci", "base_path": "railway/GroupD/notes/science", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Notes", "group": "SCIENCE", "title_prefix_en": "Science Note", "title_prefix_hi": "विज्ञान नोट्स", "encrypted": true },
-            { "id": "gd_notes_math", "base_path": "railway/GroupD/notes/maths", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Notes", "group": "MATHEMATICS", "title_prefix_en": "Maths Note", "title_prefix_hi": "गणित नोट्स", "encrypted": true },
-            { "id": "gd_notes_reas", "base_path": "railway/GroupD/notes/reasoning", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Notes", "group": "REASONING", "title_prefix_en": "Reasoning Note", "title_prefix_hi": "रीजनिंग नोट्स", "encrypted": true },
-            { "id": "gd_notes_gk", "base_path": "railway/GroupD/notes/gk", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Notes", "group": "GENERAL AWARENESS", "title_prefix_en": "GK Note", "title_prefix_hi": "सामान्य ज्ञान नोट्स", "encrypted": true },
-            { "id": "gd_prac", "base_path": "railway/GroupD/practice", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Practice", "group": "PRACTICE SETS", "title_prefix_en": "Practice Set", "title_prefix_hi": "प्रैक्टिस सेट", "encrypted": true }
-          ]
-        },
-        {
-          "id": "rrb_ntpc",
-          "title_en": "NTPC",
-          "title_hi": "NTPC",
-          "categories": ["PYQ", "Notes", "Practice"],
-          "topics": [],
-          "folder_rules": [
-            { "id": "rrb_ntpc_2026", "base_path": "railway/NTPC/pyq/2026", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "PYQ", "group": "NTPC PYQ", "title_prefix_en": "NTPC PYQ", "title_prefix_hi": "NTPC PYQ", "year": "2026", "encrypted": true },
-            { "id": "rrb_ntpc_2025", "base_path": "railway/NTPC/pyq/2025", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "PYQ", "group": "NTPC PYQ", "title_prefix_en": "NTPC PYQ", "title_prefix_hi": "NTPC PYQ", "year": "2025", "encrypted": true },
-            { "id": "rrb_ntpc_2024", "base_path": "railway/NTPC/pyq/2024", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "PYQ", "group": "NTPC PYQ", "title_prefix_en": "NTPC PYQ", "title_prefix_hi": "NTPC PYQ", "year": "2024", "encrypted": true },
-            { "id": "rrb_ntpc_notes_math", "base_path": "railway/NTPC/notes/maths", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Notes", "group": "MATHEMATICS", "title_prefix_en": "Maths Note", "title_prefix_hi": "गणित नोट्स", "encrypted": true },
-            { "id": "rrb_ntpc_notes_reas", "base_path": "railway/NTPC/notes/reasoning", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Notes", "group": "REASONING", "title_prefix_en": "Reasoning Note", "title_prefix_hi": "रीजनिंग नोट्स", "encrypted": true },
-            { "id": "rrb_ntpc_notes_gk", "base_path": "railway/NTPC/notes/gk", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Notes", "group": "GENERAL AWARENESS", "title_prefix_en": "GK Note", "title_prefix_hi": "सामान्य ज्ञान नोट्स", "encrypted": true },
-            { "id": "rrb_ntpc_prac", "base_path": "railway/NTPC/practice", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Practice", "group": "PRACTICE SETS", "title_prefix_en": "Practice Set", "title_prefix_hi": "प्रैक्टिस सेट", "encrypted": true }
-          ]
-        },
-        {
-          "id": "rrb_alp",
-          "title_en": "ALP & Tech",
-          "title_hi": "ALP / टेक",
-          "categories": ["PYQ", "Notes", "Practice"],
-          "topics": [],
-          "folder_rules": [
-            { "id": "rrb_alp_2026", "base_path": "railway/ALP/pyq/2026", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "PYQ", "group": "ALP PYQ", "title_prefix_en": "ALP PYQ", "title_prefix_hi": "ALP PYQ", "year": "2026", "encrypted": true },
-            { "id": "rrb_alp_2025", "base_path": "railway/ALP/pyq/2025", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "PYQ", "group": "ALP PYQ", "title_prefix_en": "ALP PYQ", "title_prefix_hi": "ALP PYQ", "year": "2025", "encrypted": true },
-            { "id": "rrb_alp_2024", "base_path": "railway/ALP/pyq/2024", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "PYQ", "group": "ALP PYQ", "title_prefix_en": "ALP PYQ", "title_prefix_hi": "ALP PYQ", "year": "2024", "encrypted": true },
-            { "id": "rrb_alp_notes_bse", "base_path": "railway/ALP/notes/science", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Notes", "group": "BASIC SCIENCE & ENGG", "title_prefix_en": "ALP Note", "title_prefix_hi": "ALP नोट्स", "encrypted": true },
-            { "id": "rrb_alp_notes_math", "base_path": "railway/ALP/notes/maths", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Notes", "group": "MATHEMATICS", "title_prefix_en": "Maths Note", "title_prefix_hi": "गणित नोट्स", "encrypted": true },
-            { "id": "rrb_alp_prac", "base_path": "railway/ALP/practice", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Practice", "group": "PRACTICE SETS", "title_prefix_en": "Practice Set", "title_prefix_hi": "प्रैक्टिस सेट", "encrypted": true }
-          ]
-        },
-        {
-          "id": "rrb_quizzes",
-          "title_en": "Quizzes",
-          "title_hi": "क्विज़",
-          "topics": [],
-          "quiz_routes": [
-            {
-              "route": "pyq_tests",
-              "title_en": "Railway PYQ Mock Tests",
-              "title_hi": "रेलवे PYQ मॉक टेस्ट",
-              "subtitle_en": "Year-wise & shift-wise practice tests",
-              "subtitle_hi": "वर्षवार और शिफ्टवार अभ्यास टेस्ट"
-            },
-            {
-              "route": "chapter_quizzes",
-              "title_en": "Chapter-Wise Quizzes",
-              "title_hi": "अध्यायवार क्विज़",
-              "subtitle_en": "Bilingual topic-wise MCQ sets",
-              "subtitle_hi": "द्विभाषी अध्यायवार MCQ सेट"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ssc_exams",
-      "title_en": "SSC Exams",
-      "title_hi": "SSC परीक्षाएँ",
-      "subtitle_en": "CGL • CHSL • MTS • Notes • Quizzes",
-      "subtitle_hi": "CGL • CHSL • MTS • नोट्स • क्विज़",
-      "subsections": [
-                        {
-          "id": "ssc_cgl",
-          "title_en": "SSC CGL",
-          "title_hi": "SSC CGL",
-          "categories": ["PYQ", "Notes", "Practice"],
-          "topics": [],
-          "folder_rules": [
-            { "id": "ssc_cgl_2026_math", "base_path": "ssc/cgl/pyq/2026/maths", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "PYQ", "group": "MATHEMATICS", "title_prefix_en": "CGL Maths", "title_prefix_hi": "CGL गणित", "year": "2026", "encrypted": true },
-            { "id": "ssc_cgl_2026_reas", "base_path": "ssc/cgl/pyq/2026/reasoning", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "PYQ", "group": "REASONING", "title_prefix_en": "CGL Reasoning", "title_prefix_hi": "CGL रीजनिंग", "year": "2026", "encrypted": true },
-            { "id": "ssc_cgl_2026_eng", "base_path": "ssc/cgl/pyq/2026/english", "pattern_en": "{nn}e.pdf", "pattern_hi": null, "start_index": 1, "max_count": 50, "category": "PYQ", "group": "ENGLISH", "title_prefix_en": "CGL English", "title_prefix_hi": "CGL English", "year": "2026", "encrypted": true },
-            { "id": "ssc_cgl_2026_ga", "base_path": "ssc/cgl/pyq/2026/gk", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "PYQ", "group": "GENERAL AWARENESS", "title_prefix_en": "CGL GK", "title_prefix_hi": "CGL सामान्य ज्ञान", "year": "2026", "encrypted": true },
-            { "id": "ssc_cgl_2025_math", "base_path": "ssc/cgl/pyq/2025/maths", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "PYQ", "group": "MATHEMATICS", "title_prefix_en": "CGL Maths", "title_prefix_hi": "CGL गणित", "year": "2025", "encrypted": true },
-            { "id": "ssc_cgl_2025_reas", "base_path": "ssc/cgl/pyq/2025/reasoning", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "PYQ", "group": "REASONING", "title_prefix_en": "CGL Reasoning", "title_prefix_hi": "CGL रीजनिंग", "year": "2025", "encrypted": true },
-            { "id": "ssc_cgl_2025_eng", "base_path": "ssc/cgl/pyq/2025/english", "pattern_en": "{nn}e.pdf", "pattern_hi": null, "start_index": 1, "max_count": 50, "category": "PYQ", "group": "ENGLISH", "title_prefix_en": "CGL English", "title_prefix_hi": "CGL English", "year": "2025", "encrypted": true },
-            { "id": "ssc_cgl_2025_ga", "base_path": "ssc/cgl/pyq/2025/gk", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "PYQ", "group": "GENERAL AWARENESS", "title_prefix_en": "CGL GK", "title_prefix_hi": "CGL सामान्य ज्ञान", "year": "2025", "encrypted": true },
-            { "id": "ssc_cgl_2024_all", "base_path": "ssc/cgl/pyq/2024", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "PYQ", "group": "CGL PYQ", "title_prefix_en": "CGL PYQ", "title_prefix_hi": "CGL PYQ", "year": "2024", "encrypted": true },
-            { "id": "ssc_cgl_2023_all", "base_path": "ssc/cgl/pyq/2023", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "PYQ", "group": "CGL PYQ", "title_prefix_en": "CGL PYQ", "title_prefix_hi": "CGL PYQ", "year": "2023", "encrypted": true },
-            { "id": "ssc_cgl_notes_eng", "base_path": "ssc/cgl/notes/english", "pattern_en": "{nn}e.pdf", "pattern_hi": null, "start_index": 1, "max_count": 50, "category": "Notes", "group": "ENGLISH", "title_prefix_en": "English Note", "title_prefix_hi": "English Note", "encrypted": true },
-            { "id": "ssc_cgl_notes_math", "base_path": "ssc/cgl/notes/maths", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Notes", "group": "MATHEMATICS", "title_prefix_en": "Maths Note", "title_prefix_hi": "गणित नोट्स", "encrypted": true },
-            { "id": "ssc_cgl_notes_reas", "base_path": "ssc/cgl/notes/reasoning", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Notes", "group": "REASONING", "title_prefix_en": "Reasoning Note", "title_prefix_hi": "रीजनिंग नोट्स", "encrypted": true },
-            { "id": "ssc_cgl_notes_gk", "base_path": "ssc/cgl/notes/gk", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Notes", "group": "GENERAL AWARENESS", "title_prefix_en": "GK Note", "title_prefix_hi": "सामान्य ज्ञान नोट्स", "encrypted": true },
-            { "id": "ssc_cgl_notes_comp", "base_path": "ssc/cgl/notes/computer", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Notes", "group": "COMPUTER", "title_prefix_en": "Computer Note", "title_prefix_hi": "कम्प्यूटर नोट्स", "encrypted": true },
-            { "id": "ssc_cgl_prac", "base_path": "ssc/cgl/practice", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Practice", "group": "PRACTICE SETS", "title_prefix_en": "CGL Practice", "title_prefix_hi": "CGL प्रैक्टिस", "encrypted": true }
-          ]
-        },
-        {
-          "id": "ssc_chsl",
-          "title_en": "SSC CHSL",
-          "title_hi": "SSC CHSL",
-          "categories": ["PYQ", "Notes", "Practice"],
-          "topics": [],
-          "folder_rules": [
-            { "id": "ssc_chsl_2026", "base_path": "ssc/chsl/pyq/2026", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "PYQ", "group": "CHSL PYQ", "title_prefix_en": "CHSL PYQ", "title_prefix_hi": "CHSL PYQ", "year": "2026", "encrypted": true },
-            { "id": "ssc_chsl_2025", "base_path": "ssc/chsl/pyq/2025", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "PYQ", "group": "CHSL PYQ", "title_prefix_en": "CHSL PYQ", "title_prefix_hi": "CHSL PYQ", "year": "2025", "encrypted": true },
-            { "id": "ssc_chsl_2024", "base_path": "ssc/chsl/pyq/2024", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "PYQ", "group": "CHSL PYQ", "title_prefix_en": "CHSL PYQ", "title_prefix_hi": "CHSL PYQ", "year": "2024", "encrypted": true },
-            { "id": "ssc_chsl_notes_eng", "base_path": "ssc/chsl/notes/english", "pattern_en": "{nn}e.pdf", "pattern_hi": null, "start_index": 1, "max_count": 50, "category": "Notes", "group": "ENGLISH", "title_prefix_en": "English Note", "title_prefix_hi": "English Note", "encrypted": true },
-            { "id": "ssc_chsl_notes_math", "base_path": "ssc/chsl/notes/maths", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Notes", "group": "MATHEMATICS", "title_prefix_en": "Maths Note", "title_prefix_hi": "गणित नोट्स", "encrypted": true },
-            { "id": "ssc_chsl_notes_gk", "base_path": "ssc/chsl/notes/gk", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Notes", "group": "GENERAL AWARENESS", "title_prefix_en": "GK Note", "title_prefix_hi": "सामान्य ज्ञान नोट्स", "encrypted": true },
-            { "id": "ssc_chsl_prac", "base_path": "ssc/chsl/practice", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Practice", "group": "PRACTICE SETS", "title_prefix_en": "CHSL Practice", "title_prefix_hi": "CHSL प्रैक्टिस", "encrypted": true }
-          ]
-        },
-        {
-          "id": "ssc_mts",
-          "title_en": "MTS & GD",
-          "title_hi": "MTS एवं GD",
-          "categories": ["PYQ", "Notes", "Practice"],
-          "topics": [],
-          "folder_rules": [
-            { "id": "ssc_mts_2026", "base_path": "ssc/mts/pyq/2026", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "PYQ", "group": "MTS & GD PYQ", "title_prefix_en": "MTS & GD PYQ", "title_prefix_hi": "MTS एवं GD PYQ", "year": "2026", "encrypted": true },
-            { "id": "ssc_mts_2025", "base_path": "ssc/mts/pyq/2025", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "PYQ", "group": "MTS & GD PYQ", "title_prefix_en": "MTS & GD PYQ", "title_prefix_hi": "MTS एवं GD PYQ", "year": "2025", "encrypted": true },
-            { "id": "ssc_mts_2024", "base_path": "ssc/mts/pyq/2024", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "PYQ", "group": "MTS & GD PYQ", "title_prefix_en": "MTS & GD PYQ", "title_prefix_hi": "MTS एवं GD PYQ", "year": "2024", "encrypted": true },
-            { "id": "ssc_mts_notes_eng", "base_path": "ssc/mts/notes/english", "pattern_en": "{nn}e.pdf", "pattern_hi": null, "start_index": 1, "max_count": 50, "category": "Notes", "group": "ENGLISH", "title_prefix_en": "English Note", "title_prefix_hi": "English Note", "encrypted": true },
-            { "id": "ssc_mts_notes_math", "base_path": "ssc/mts/notes/maths", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Notes", "group": "MATHEMATICS", "title_prefix_en": "Maths Note", "title_prefix_hi": "गणित नोट्स", "encrypted": true },
-            { "id": "ssc_mts_notes_gk", "base_path": "ssc/mts/notes/gk", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Notes", "group": "GENERAL AWARENESS", "title_prefix_en": "GK Note", "title_prefix_hi": "सामान्य ज्ञान नोट्स", "encrypted": true },
-            { "id": "ssc_mts_prac", "base_path": "ssc/mts/practice", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Practice", "group": "PRACTICE SETS", "title_prefix_en": "MTS Practice", "title_prefix_hi": "MTS प्रैक्टिस", "encrypted": true }
-          ]
-        },
-                {
-          "id": "ssc_notes",
-          "title_en": "Notes",
-          "title_hi": "नोट्स",
-          "categories": ["Economy", "English", "Maths", "Reasoning", "GK", "Computer"],
-          "topics": [
-            { "id": "ssc_econ_01", "title_en": "01. Basics of Economy", "title_hi": "01. Basics of Economy", "file_en": "econ_note_01e.pdf", "file_hi": null, "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/01e.pdf", "url_hi": null, "encrypted": true, "category": "Economy", "group": "ECONOMY NOTES" },
-            { "id": "ssc_econ_02", "title_en": "02. Microeconomics", "title_hi": "02. Microeconomics", "file_en": "econ_note_02e.pdf", "file_hi": null, "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/02e.pdf", "url_hi": null, "encrypted": true, "category": "Economy", "group": "ECONOMY NOTES" },
-            { "id": "ssc_econ_03", "title_en": "03. Inflation and Unemployment", "title_hi": "03. Inflation and Unemployment", "file_en": "econ_note_03e.pdf", "file_hi": null, "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/03e.pdf", "url_hi": null, "encrypted": true, "category": "Economy", "group": "ECONOMY NOTES" },
-            { "id": "ssc_econ_04", "title_en": "04. National Income", "title_hi": "04. National Income", "file_en": "econ_note_04e.pdf", "file_hi": null, "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/04e.pdf", "url_hi": null, "encrypted": true, "category": "Economy", "group": "ECONOMY NOTES" },
-            { "id": "ssc_econ_05", "title_en": "05. Budget and Taxation", "title_hi": "05. Budget and Taxation", "file_en": "econ_note_05e.pdf", "file_hi": null, "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/05e.pdf", "url_hi": null, "encrypted": true, "category": "Economy", "group": "ECONOMY NOTES" },
-            { "id": "ssc_econ_06", "title_en": "06. Monetary Policy", "title_hi": "06. Monetary Policy", "file_en": "econ_note_06e.pdf", "file_hi": null, "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/06e.pdf", "url_hi": null, "encrypted": true, "category": "Economy", "group": "ECONOMY NOTES" },
-            { "id": "ssc_econ_07", "title_en": "07. Banking System (Part 1)", "title_hi": "07. Banking System (Part 1)", "file_en": "econ_note_07e.pdf", "file_hi": null, "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/07e.pdf", "url_hi": null, "encrypted": true, "category": "Economy", "group": "ECONOMY NOTES" },
-            { "id": "ssc_econ_08", "title_en": "08. Banking System (Part 2)", "title_hi": "08. Banking System (Part 2)", "file_en": "econ_note_08e.pdf", "file_hi": null, "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/08e.pdf", "url_hi": null, "encrypted": true, "category": "Economy", "group": "ECONOMY NOTES" },
-            { "id": "ssc_econ_09", "title_en": "09. Balance of Payment", "title_hi": "09. Balance of Payment", "file_en": "econ_note_09e.pdf", "file_hi": null, "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/09e.pdf", "url_hi": null, "encrypted": true, "category": "Economy", "group": "ECONOMY NOTES" },
-            { "id": "ssc_econ_10", "title_en": "10. Poverty", "title_hi": "10. Poverty", "file_en": "econ_note_10e.pdf", "file_hi": null, "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/10e.pdf", "url_hi": null, "encrypted": true, "category": "Economy", "group": "ECONOMY NOTES" },
-            { "id": "ssc_econ_11", "title_en": "11. Five Year Plans", "title_hi": "11. Five Year Plans", "file_en": "econ_note_11e.pdf", "file_hi": null, "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/11e.pdf", "url_hi": null, "encrypted": true, "category": "Economy", "group": "ECONOMY NOTES" }
+          "categories": [
+            "PYQ",
+            "Notes",
+            "Practice"
           ],
           "folder_rules": [
-            { "id": "ssc_notes_econ_auto", "base_path": "general_science/economy/notes", "pattern_en": "{nn}e.pdf", "pattern_hi": null, "start_index": 12, "max_count": 50, "category": "Economy", "group": "ECONOMY NOTES", "title_prefix_en": "Economy Note", "title_prefix_hi": "Economy Note", "encrypted": true },
-            { "id": "ssc_notes_eng", "base_path": "ssc/notes/english", "pattern_en": "{nn}e.pdf", "pattern_hi": null, "start_index": 1, "max_count": 50, "category": "English", "group": "ENGLISH", "title_prefix_en": "English Note", "title_prefix_hi": "English Note", "encrypted": true },
-            { "id": "ssc_notes_math", "base_path": "ssc/notes/maths", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Maths", "group": "MATHEMATICS", "title_prefix_en": "Maths Note", "title_prefix_hi": "गणित नोट्स", "encrypted": true },
-            { "id": "ssc_notes_reas", "base_path": "ssc/notes/reasoning", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Reasoning", "group": "REASONING", "title_prefix_en": "Reasoning Note", "title_prefix_hi": "रीजनिंग नोट्स", "encrypted": true },
-            { "id": "ssc_notes_gk", "base_path": "ssc/notes/gk", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "GK", "group": "GENERAL AWARENESS", "title_prefix_en": "GK Note", "title_prefix_hi": "सामान्य ज्ञान नोट्स", "encrypted": true },
-            { "id": "ssc_notes_comp", "base_path": "ssc/notes/computer", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Computer", "group": "COMPUTER", "title_prefix_en": "Computer Note", "title_prefix_hi": "कम्प्यूटर नोट्स", "encrypted": true }
-          ]
-        },
-        {
-          "id": "ssc_quizzes",
-          "title_en": "Quizzes",
-          "title_hi": "क्विज़",
-          "topics": [],
-          "quiz_routes": [
             {
-              "route": "pyq_tests",
-              "title_en": "SSC PYQ Mock Tests",
-              "title_hi": "SSC PYQ मॉक टेस्ट",
-              "subtitle_en": "Official SSC year-wise & shift-wise tests",
-              "subtitle_hi": "आधिकारिक SSC वर्षवार और शिफ्टवार टेस्ट"
+              "id": "gd_phy_auto",
+              "base_path": "railway/GroupD/pyq/2025-2026/generalScience/physics",
+              "pattern_en": "{n}e.pdf",
+              "pattern_hi": "hindi/{n}h.pdf",
+              "start_index": 10,
+              "max_count": 50,
+              "category": "PYQ",
+              "group": "PHYSICS",
+              "title_prefix_en": "Physics Set",
+              "title_prefix_hi": "भौतिकी सेट",
+              "year": "2025–26",
+              "encrypted": true
             },
             {
-              "route": "chapter_quizzes",
-              "title_en": "Chapter-Wise Quizzes",
-              "title_hi": "अध्यायवार क्विज़",
-              "subtitle_en": "Polity, History, Geography & Science MCQs",
-              "subtitle_hi": "राजनीति, इतिहास, भूगोल और विज्ञान MCQ"
+              "id": "gd_chem_auto",
+              "base_path": "railway/GroupD/pyq/2025-2026/generalScience/chemistry",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 11,
+              "max_count": 50,
+              "category": "PYQ",
+              "group": "CHEMISTRY",
+              "title_prefix_en": "Chemistry Set",
+              "title_prefix_hi": "रसायन सेट",
+              "year": "2025–26",
+              "encrypted": true
+            },
+            {
+              "id": "gd_bio_auto",
+              "base_path": "railway/GroupD/pyq/2025-2026/generalScience/biology",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 12,
+              "max_count": 50,
+              "category": "PYQ",
+              "group": "BIOLOGY",
+              "title_prefix_en": "Biology Set",
+              "title_prefix_hi": "जीव विज्ञान सेट",
+              "year": "2025–26",
+              "encrypted": true
+            },
+            {
+              "id": "gd_math_auto",
+              "base_path": "railway/GroupD/pyq/2025-2026/maths",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 30,
+              "max_count": 50,
+              "category": "PYQ",
+              "group": "MATHEMATICS",
+              "title_prefix_en": "Maths Set",
+              "title_prefix_hi": "गणित सेट",
+              "year": "2025–26",
+              "encrypted": true
+            },
+            {
+              "id": "gd_reas_auto",
+              "base_path": "railway/GroupD/pyq/2025-2026/reasoning",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 17,
+              "max_count": 50,
+              "category": "PYQ",
+              "group": "REASONING",
+              "title_prefix_en": "Reasoning Set",
+              "title_prefix_hi": "रीजनिंग सेट",
+              "year": "2025–26",
+              "encrypted": true
+            },
+            {
+              "id": "gd_ca_auto",
+              "base_path": "railway/GroupD/pyq/2025-2026/currentaffair",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 21,
+              "max_count": 50,
+              "category": "PYQ",
+              "group": "CURRENT AFFAIRS",
+              "title_prefix_en": "Current Affairs Set",
+              "title_prefix_hi": "समसामयिकी सेट",
+              "year": "2025–26",
+              "encrypted": true
+            },
+            {
+              "id": "gd_pyq_2026",
+              "base_path": "railway/GroupD/pyq/2026",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "category": "PYQ",
+              "group": "GROUP D PYQ",
+              "title_prefix_en": "Group D PYQ",
+              "title_prefix_hi": "ग्रुप D PYQ",
+              "year": "2026",
+              "encrypted": true
+            },
+            {
+              "id": "gd_pyq_2025",
+              "base_path": "railway/GroupD/pyq/2025",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "category": "PYQ",
+              "group": "GROUP D PYQ",
+              "title_prefix_en": "Group D PYQ",
+              "title_prefix_hi": "ग्रुप D PYQ",
+              "year": "2025",
+              "encrypted": true
+            },
+            {
+              "id": "gd_pyq_2024",
+              "base_path": "railway/GroupD/pyq/2024",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "category": "PYQ",
+              "group": "GROUP D PYQ",
+              "title_prefix_en": "Group D PYQ",
+              "title_prefix_hi": "ग्रुप D PYQ",
+              "year": "2024",
+              "encrypted": true
+            },
+            {
+              "id": "gd_notes_sci",
+              "base_path": "railway/GroupD/notes/science",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "category": "Notes",
+              "group": "SCIENCE",
+              "title_prefix_en": "Science Note",
+              "title_prefix_hi": "विज्ञान नोट्स",
+              "encrypted": true
+            },
+            {
+              "id": "gd_notes_math",
+              "base_path": "railway/GroupD/notes/maths",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "category": "Notes",
+              "group": "MATHEMATICS",
+              "title_prefix_en": "Maths Note",
+              "title_prefix_hi": "गणित नोट्स",
+              "encrypted": true
+            },
+            {
+              "id": "gd_notes_reas",
+              "base_path": "railway/GroupD/notes/reasoning",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "category": "Notes",
+              "group": "REASONING",
+              "title_prefix_en": "Reasoning Note",
+              "title_prefix_hi": "रीजनिंग नोट्स",
+              "encrypted": true
+            },
+            {
+              "id": "gd_notes_gk",
+              "base_path": "railway/GroupD/notes/gk",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "category": "Notes",
+              "group": "GENERAL AWARENESS",
+              "title_prefix_en": "GK Note",
+              "title_prefix_hi": "सामान्य ज्ञान नोट्स",
+              "encrypted": true
+            },
+            {
+              "id": "gd_prac",
+              "base_path": "railway/GroupD/practice",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "category": "Practice",
+              "group": "PRACTICE SETS",
+              "title_prefix_en": "Practice Set",
+              "title_prefix_hi": "प्रैक्टिस सेट",
+              "encrypted": true
             }
           ]
         }
@@ -1602,7 +1615,7 @@
           "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/current/hindi/35h.pdf",
           "encrypted": true
         },
-                {
+        {
           "id": "ca_35e",
           "title_en": "35. Current Affairs MCQs",
           "title_hi": "36. करेंट अफेयर्स वस्तुनिष्ठ प्रश्न (MCQs)",
@@ -1739,7 +1752,7 @@
           "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/Static/oneLiner/hindi/09h.pdf",
           "encrypted": true
         },
-                {
+        {
           "id": "static_10",
           "title_en": "10. State General Knowledge",
           "title_hi": "10. राज्य सामान्य ज्ञान",
@@ -1765,14 +1778,14 @@
         }
       ]
     },
-        {
+    {
       "id": "ncert_notes",
       "title_en": "GS & NCERT Notes",
       "title_hi": "GS एवं NCERT नोट्स",
-      "subtitle_en": "Economy • History • Polity • Geography",
-      "subtitle_hi": "अर्थशास्त्र • इतिहास • राजनीति • भूगोल",
+      "subtitle_en": "History • Polity • Geography • Economy",
+      "subtitle_hi": "इतिहास • राजनीति • भूगोल • अर्थशास्त्र",
       "subsections": [
-                        {
+        {
           "id": "ncert_economy",
           "title_en": "Economics",
           "title_hi": "Economics (EN)",
@@ -1909,7 +1922,7 @@
               "encrypted": true,
               "group": "INDIAN ECONOMY"
             },
-                        {
+            {
               "id": "ncert_econ_13",
               "title_en": "13. Appendix",
               "title_hi": "13. Appendix",
@@ -1921,7 +1934,7 @@
               "group": "INDIAN ECONOMY"
             }
           ],
-                              "folder_rules": [
+          "folder_rules": [
             {
               "id": "ncert_econ_auto",
               "base_path": "general_science/economy/ncert_notes",
@@ -2360,7 +2373,7 @@
               "encrypted": true,
               "group": "ART AND CULTURE"
             },
-                        {
+            {
               "id": "ncert_hist_39",
               "title_en": "39. Appendix",
               "title_hi": "39. Appendix",
@@ -2667,7 +2680,7 @@
               "encrypted": true,
               "group": "INDIAN POLITY AND GOVERNANCE"
             },
-                        {
+            {
               "id": "ncert_pol_26",
               "title_en": "26. Appendix",
               "title_hi": "26. Appendix",
@@ -3073,7 +3086,7 @@
               "encrypted": true,
               "group": "ENVIRONMENT AND ECOLOGY"
             },
-                        {
+            {
               "id": "ncert_geo_35",
               "title_en": "35. Appendix",
               "title_hi": "35. Appendix",
@@ -3099,15 +3112,154 @@
               "encrypted": true
             }
           ]
+        },
+        {
+          "id": "economy_notes",
+          "title_en": "Economy Notes",
+          "title_hi": "Economy Notes",
+          "topics": [
+            {
+              "id": "ssc_econ_01",
+              "title_en": "01. Basics of Economy",
+              "title_hi": "01. Basics of Economy",
+              "file_en": "econ_note_01e.pdf",
+              "file_hi": null,
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/01e.pdf",
+              "url_hi": null,
+              "encrypted": true,
+              "category": "Economy",
+              "group": "ECONOMY NOTES"
+            },
+            {
+              "id": "ssc_econ_02",
+              "title_en": "02. Microeconomics",
+              "title_hi": "02. Microeconomics",
+              "file_en": "econ_note_02e.pdf",
+              "file_hi": null,
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/02e.pdf",
+              "url_hi": null,
+              "encrypted": true,
+              "category": "Economy",
+              "group": "ECONOMY NOTES"
+            },
+            {
+              "id": "ssc_econ_03",
+              "title_en": "03. Inflation and Unemployment",
+              "title_hi": "03. Inflation and Unemployment",
+              "file_en": "econ_note_03e.pdf",
+              "file_hi": null,
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/03e.pdf",
+              "url_hi": null,
+              "encrypted": true,
+              "category": "Economy",
+              "group": "ECONOMY NOTES"
+            },
+            {
+              "id": "ssc_econ_04",
+              "title_en": "04. National Income",
+              "title_hi": "04. National Income",
+              "file_en": "econ_note_04e.pdf",
+              "file_hi": null,
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/04e.pdf",
+              "url_hi": null,
+              "encrypted": true,
+              "category": "Economy",
+              "group": "ECONOMY NOTES"
+            },
+            {
+              "id": "ssc_econ_05",
+              "title_en": "05. Budget and Taxation",
+              "title_hi": "05. Budget and Taxation",
+              "file_en": "econ_note_05e.pdf",
+              "file_hi": null,
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/05e.pdf",
+              "url_hi": null,
+              "encrypted": true,
+              "category": "Economy",
+              "group": "ECONOMY NOTES"
+            },
+            {
+              "id": "ssc_econ_06",
+              "title_en": "06. Monetary Policy",
+              "title_hi": "06. Monetary Policy",
+              "file_en": "econ_note_06e.pdf",
+              "file_hi": null,
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/06e.pdf",
+              "url_hi": null,
+              "encrypted": true,
+              "category": "Economy",
+              "group": "ECONOMY NOTES"
+            },
+            {
+              "id": "ssc_econ_07",
+              "title_en": "07. Banking System (Part 1)",
+              "title_hi": "07. Banking System (Part 1)",
+              "file_en": "econ_note_07e.pdf",
+              "file_hi": null,
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/07e.pdf",
+              "url_hi": null,
+              "encrypted": true,
+              "category": "Economy",
+              "group": "ECONOMY NOTES"
+            },
+            {
+              "id": "ssc_econ_08",
+              "title_en": "08. Banking System (Part 2)",
+              "title_hi": "08. Banking System (Part 2)",
+              "file_en": "econ_note_08e.pdf",
+              "file_hi": null,
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/08e.pdf",
+              "url_hi": null,
+              "encrypted": true,
+              "category": "Economy",
+              "group": "ECONOMY NOTES"
+            },
+            {
+              "id": "ssc_econ_09",
+              "title_en": "09. Balance of Payment",
+              "title_hi": "09. Balance of Payment",
+              "file_en": "econ_note_09e.pdf",
+              "file_hi": null,
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/09e.pdf",
+              "url_hi": null,
+              "encrypted": true,
+              "category": "Economy",
+              "group": "ECONOMY NOTES"
+            },
+            {
+              "id": "ssc_econ_10",
+              "title_en": "10. Poverty",
+              "title_hi": "10. Poverty",
+              "file_en": "econ_note_10e.pdf",
+              "file_hi": null,
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/10e.pdf",
+              "url_hi": null,
+              "encrypted": true,
+              "category": "Economy",
+              "group": "ECONOMY NOTES"
+            },
+            {
+              "id": "ssc_econ_11",
+              "title_en": "11. Five Year Plans",
+              "title_hi": "11. Five Year Plans",
+              "file_en": "econ_note_11e.pdf",
+              "file_hi": null,
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/general_science/economy/notes/11e.pdf",
+              "url_hi": null,
+              "encrypted": true,
+              "category": "Economy",
+              "group": "ECONOMY NOTES"
+            }
+          ]
         }
       ]
     },
-        {
+    {
       "id": "books_notes",
       "title_en": "Books & Practice",
       "title_hi": "पुस्तकें एवं अभ्यास",
-      "subtitle_en": "Computer • Reasoning • Maths",
-      "subtitle_hi": "कम्प्यूटर • रीजनिंग • गणित",
+      "subtitle_en": "Computer • Reasoning",
+      "subtitle_hi": "कम्प्यूटर • रीजनिंग",
       "subsections": [
         {
           "id": "comp_book",
@@ -3284,7 +3436,7 @@
               "file_hi": "17hi.pdf",
               "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/computer/17hi.pdf"
             },
-                        {
+            {
               "id": "comp_18",
               "title_en": "18. Glossary",
               "title_hi": "18. Glossary",
@@ -3629,7 +3781,7 @@
               "encrypted": true,
               "group": "SECTION C — NONVERBAL REASONING"
             },
-                        {
+            {
               "id": "reas_29",
               "title_en": "29. Rule Detection",
               "title_hi": "29. Rule Detection",
@@ -3641,7 +3793,7 @@
               "group": "SECTION C — NONVERBAL REASONING"
             }
           ],
-                    "folder_rules": [
+          "folder_rules": [
             {
               "id": "reas_auto",
               "base_path": "books/reasoning",
@@ -3654,63 +3806,6 @@
               "title_prefix_hi": "Reasoning Chapter",
               "encrypted": true
             }
-          ]
-        },
-                {
-          "id": "maths_book",
-          "title_en": "Maths",
-          "title_hi": "गणित",
-          "categories": ["Arithmetic", "Advance Maths", "Formulas"],
-          "topics": [],
-          "folder_rules": [
-            { "id": "maths_arith_auto", "base_path": "books/maths/arithmetic", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Arithmetic", "group": "ARITHMETIC", "title_prefix_en": "Arithmetic Chapter", "title_prefix_hi": "अंकगणित अध्याय", "encrypted": true },
-            { "id": "maths_adv_auto", "base_path": "books/maths/advance", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Advance Maths", "group": "ADVANCE MATHS", "title_prefix_en": "Advance Chapter", "title_prefix_hi": "एडवांस गणित", "encrypted": true },
-            { "id": "maths_form_auto", "base_path": "books/maths/formulas", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Formulas", "group": "FORMULA SHEETS", "title_prefix_en": "Formula Sheet", "title_prefix_hi": "सूत्र शीट", "encrypted": true }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "general_science",
-      "title_en": "General Science",
-      "title_hi": "सामान्य विज्ञान",
-      "subtitle_en": "Physics • Chemistry • Biology",
-      "subtitle_hi": "भौतिकी • रसायन • जीव विज्ञान",
-      "subsections": [
-        {
-          "id": "gs_physics",
-          "title_en": "Physics",
-          "title_hi": "भौतिक विज्ञान",
-          "categories": ["Notes", "One-Liner", "Practice"],
-          "topics": [],
-          "folder_rules": [
-            { "id": "gs_phy_notes", "base_path": "general_science/physics/notes", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Notes", "group": "PHYSICS NOTES", "title_prefix_en": "Physics Note", "title_prefix_hi": "भौतिकी नोट्स", "encrypted": true },
-            { "id": "gs_phy_one", "base_path": "general_science/physics/oneliner", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "One-Liner", "group": "ONE-LINER", "title_prefix_en": "Physics One-Liner", "title_prefix_hi": "भौतिकी वन-लाइनर", "encrypted": true },
-            { "id": "gs_phy_prac", "base_path": "general_science/physics/practice", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Practice", "group": "PRACTICE", "title_prefix_en": "Physics Practice", "title_prefix_hi": "भौतिकी अभ्यास", "encrypted": true }
-          ]
-        },
-        {
-          "id": "gs_chemistry",
-          "title_en": "Chemistry",
-          "title_hi": "रसायन विज्ञान",
-          "categories": ["Notes", "One-Liner", "Practice"],
-          "topics": [],
-          "folder_rules": [
-            { "id": "gs_chem_notes", "base_path": "general_science/chemistry/notes", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Notes", "group": "CHEMISTRY NOTES", "title_prefix_en": "Chemistry Note", "title_prefix_hi": "रसायन नोट्स", "encrypted": true },
-            { "id": "gs_chem_one", "base_path": "general_science/chemistry/oneliner", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "One-Liner", "group": "ONE-LINER", "title_prefix_en": "Chemistry One-Liner", "title_prefix_hi": "रसायन वन-लाइनर", "encrypted": true },
-            { "id": "gs_chem_prac", "base_path": "general_science/chemistry/practice", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Practice", "group": "PRACTICE", "title_prefix_en": "Chemistry Practice", "title_prefix_hi": "रसायन अभ्यास", "encrypted": true }
-          ]
-        },
-        {
-          "id": "gs_biology",
-          "title_en": "Biology",
-          "title_hi": "जीव विज्ञान",
-          "categories": ["Notes", "One-Liner", "Practice"],
-          "topics": [],
-          "folder_rules": [
-            { "id": "gs_bio_notes", "base_path": "general_science/biology/notes", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Notes", "group": "BIOLOGY NOTES", "title_prefix_en": "Biology Note", "title_prefix_hi": "जीव विज्ञान नोट्स", "encrypted": true },
-            { "id": "gs_bio_one", "base_path": "general_science/biology/oneliner", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "One-Liner", "group": "ONE-LINER", "title_prefix_en": "Biology One-Liner", "title_prefix_hi": "जीव विज्ञान वन-लाइनर", "encrypted": true },
-            { "id": "gs_bio_prac", "base_path": "general_science/biology/practice", "pattern_en": "{nn}e.pdf", "pattern_hi": "hindi/{nn}h.pdf", "start_index": 1, "max_count": 50, "category": "Practice", "group": "PRACTICE", "title_prefix_en": "Biology Practice", "title_prefix_hi": "जीव विज्ञान अभ्यास", "encrypted": true }
           ]
         }
       ]
