@@ -1,12 +1,12 @@
 {
-  "version": 7,
+  "version": 8,
   "sections": [
     {
       "id": "railway_exams",
       "title_en": "Railway Exams",
       "title_hi": "रेलवे परीक्षाएँ",
-      "subtitle_en": "Group D • Topic-Wise PYQs (2025–26)",
-      "subtitle_hi": "ग्रुप D • विषयवार PYQ (2025–26)",
+      "subtitle_en": "Group D • NTPC UG (2025–26)",
+      "subtitle_hi": "ग्रुप D • NTPC UG (2025–26)",
       "subsections": [
         {
           "id": "rrb_group_d",
@@ -1257,6 +1257,394 @@
               "encrypted": true
             }
           ]
+        },
+        {
+          "id": "rrb_ug",
+          "title_en": "NTPC UG",
+          "title_hi": "NTPC UG",
+          "topics": [
+            {
+              "id": "rrb_ug_25_26_01",
+              "title_en": "NTPC UG PYQ Set 01",
+              "title_hi": "NTPC UG PYQ सेट 01",
+              "file_en": "rrb_ug_25_26_01e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/Undergraduate/PYQ/25-26/01e.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "year": "2025–26"
+            },
+            {
+              "id": "rrb_ug_25_26_02",
+              "title_en": "NTPC UG PYQ Set 02",
+              "title_hi": "NTPC UG PYQ सेट 02",
+              "file_en": "rrb_ug_25_26_02e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/Undergraduate/PYQ/25-26/02e.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "year": "2025–26"
+            },
+            {
+              "id": "rrb_ug_25_26_03",
+              "title_en": "NTPC UG PYQ Set 03",
+              "title_hi": "NTPC UG PYQ सेट 03",
+              "file_en": "rrb_ug_25_26_03e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/Undergraduate/PYQ/25-26/03e.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "year": "2025–26"
+            },
+            {
+              "id": "rrb_ug_25_26_04",
+              "title_en": "NTPC UG PYQ Set 04",
+              "title_hi": "NTPC UG PYQ सेट 04",
+              "file_en": "rrb_ug_25_26_04e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/Undergraduate/PYQ/25-26/04e.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "year": "2025–26"
+            },
+            {
+              "id": "rrb_ug_25_26_05",
+              "title_en": "NTPC UG PYQ Set 05",
+              "title_hi": "NTPC UG PYQ सेट 05",
+              "file_en": "rrb_ug_25_26_05e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/Undergraduate/PYQ/25-26/05e.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "year": "2025–26"
+            },
+            {
+              "id": "rrb_ug_25_26_06",
+              "title_en": "NTPC UG PYQ Set 06",
+              "title_hi": "NTPC UG PYQ सेट 06",
+              "file_en": "rrb_ug_25_26_06e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/Undergraduate/PYQ/25-26/06e.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "year": "2025–26"
+            },
+            {
+              "id": "rrb_ug_25_26_07",
+              "title_en": "NTPC UG PYQ Set 07",
+              "title_hi": "NTPC UG PYQ सेट 07",
+              "file_en": "rrb_ug_25_26_07e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/Undergraduate/PYQ/25-26/07e.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "year": "2025–26"
+            },
+            {
+              "id": "rrb_ug_25_26_08",
+              "title_en": "NTPC UG PYQ Set 08",
+              "title_hi": "NTPC UG PYQ सेट 08",
+              "file_en": "rrb_ug_25_26_08e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/Undergraduate/PYQ/25-26/08e.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "year": "2025–26"
+            },
+            {
+              "id": "rrb_ug_25_26_09",
+              "title_en": "NTPC UG PYQ Set 09",
+              "title_hi": "NTPC UG PYQ सेट 09",
+              "file_en": "rrb_ug_25_26_09e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/Undergraduate/PYQ/25-26/09e.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "year": "2025–26"
+            },
+            {
+              "id": "rrb_ug_25_26_10",
+              "title_en": "NTPC UG PYQ Set 10",
+              "title_hi": "NTPC UG PYQ सेट 10",
+              "file_en": "rrb_ug_25_26_10e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/Undergraduate/PYQ/25-26/10e.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "year": "2025–26"
+            },
+            {
+              "id": "rrb_ug_25_26_11",
+              "title_en": "NTPC UG PYQ Set 11",
+              "title_hi": "NTPC UG PYQ सेट 11",
+              "file_en": "rrb_ug_25_26_11e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/Undergraduate/PYQ/25-26/11e.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "year": "2025–26"
+            },
+            {
+              "id": "rrb_ug_25_26_12",
+              "title_en": "NTPC UG PYQ Set 12",
+              "title_hi": "NTPC UG PYQ सेट 12",
+              "file_en": "rrb_ug_25_26_12e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/Undergraduate/PYQ/25-26/12e.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "year": "2025–26"
+            },
+            {
+              "id": "rrb_ug_25_26_13",
+              "title_en": "NTPC UG PYQ Set 13",
+              "title_hi": "NTPC UG PYQ सेट 13",
+              "file_en": "rrb_ug_25_26_13e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/Undergraduate/PYQ/25-26/13e.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "year": "2025–26"
+            },
+            {
+              "id": "rrb_ug_25_26_14",
+              "title_en": "NTPC UG PYQ Set 14",
+              "title_hi": "NTPC UG PYQ सेट 14",
+              "file_en": "rrb_ug_25_26_14e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/Undergraduate/PYQ/25-26/14e.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "year": "2025–26"
+            },
+            {
+              "id": "rrb_ug_25_26_15",
+              "title_en": "NTPC UG PYQ Set 15",
+              "title_hi": "NTPC UG PYQ सेट 15",
+              "file_en": "rrb_ug_25_26_15e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/Undergraduate/PYQ/25-26/15e.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "year": "2025–26"
+            },
+            {
+              "id": "rrb_ug_25_26_16",
+              "title_en": "NTPC UG PYQ Set 16",
+              "title_hi": "NTPC UG PYQ सेट 16",
+              "file_en": "rrb_ug_25_26_16e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/Undergraduate/PYQ/25-26/16e.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "year": "2025–26"
+            },
+            {
+              "id": "rrb_ug_25_26_17",
+              "title_en": "NTPC UG PYQ Set 17",
+              "title_hi": "NTPC UG PYQ सेट 17",
+              "file_en": "rrb_ug_25_26_17e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/Undergraduate/PYQ/25-26/17e.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "year": "2025–26"
+            },
+            {
+              "id": "rrb_ug_25_26_18",
+              "title_en": "NTPC UG PYQ Set 18",
+              "title_hi": "NTPC UG PYQ सेट 18",
+              "file_en": "rrb_ug_25_26_18e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/Undergraduate/PYQ/25-26/18e.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "year": "2025–26"
+            },
+            {
+              "id": "rrb_ug_25_26_19",
+              "title_en": "NTPC UG PYQ Set 19",
+              "title_hi": "NTPC UG PYQ सेट 19",
+              "file_en": "rrb_ug_25_26_19e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/Undergraduate/PYQ/25-26/19e.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "year": "2025–26"
+            },
+            {
+              "id": "rrb_ug_25_26_20",
+              "title_en": "NTPC UG PYQ Set 20",
+              "title_hi": "NTPC UG PYQ सेट 20",
+              "file_en": "rrb_ug_25_26_20e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/Undergraduate/PYQ/25-26/20e.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "year": "2025–26"
+            },
+            {
+              "id": "rrb_ug_25_26_21",
+              "title_en": "NTPC UG PYQ Set 21",
+              "title_hi": "NTPC UG PYQ सेट 21",
+              "file_en": "rrb_ug_25_26_21e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/Undergraduate/PYQ/25-26/21e.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "year": "2025–26"
+            },
+            {
+              "id": "rrb_ug_25_26_22",
+              "title_en": "NTPC UG PYQ Set 22",
+              "title_hi": "NTPC UG PYQ सेट 22",
+              "file_en": "rrb_ug_25_26_22e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/Undergraduate/PYQ/25-26/22e.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "year": "2025–26"
+            },
+            {
+              "id": "rrb_ug_25_26_23",
+              "title_en": "NTPC UG PYQ Set 23",
+              "title_hi": "NTPC UG PYQ सेट 23",
+              "file_en": "rrb_ug_25_26_23e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/Undergraduate/PYQ/25-26/23e.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "year": "2025–26"
+            },
+            {
+              "id": "rrb_ug_25_26_24",
+              "title_en": "NTPC UG PYQ Set 24",
+              "title_hi": "NTPC UG PYQ सेट 24",
+              "file_en": "rrb_ug_25_26_24e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/Undergraduate/PYQ/25-26/24e.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "year": "2025–26"
+            },
+            {
+              "id": "rrb_ug_25_26_25",
+              "title_en": "NTPC UG PYQ Set 25",
+              "title_hi": "NTPC UG PYQ सेट 25",
+              "file_en": "rrb_ug_25_26_25e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/Undergraduate/PYQ/25-26/25e.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "year": "2025–26"
+            },
+            {
+              "id": "rrb_ug_25_26_26",
+              "title_en": "NTPC UG PYQ Set 26",
+              "title_hi": "NTPC UG PYQ सेट 26",
+              "file_en": "rrb_ug_25_26_26e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/Undergraduate/PYQ/25-26/26e.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "year": "2025–26"
+            },
+            {
+              "id": "rrb_ug_25_26_27",
+              "title_en": "NTPC UG PYQ Set 27",
+              "title_hi": "NTPC UG PYQ सेट 27",
+              "file_en": "rrb_ug_25_26_27e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/Undergraduate/PYQ/25-26/27e.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "year": "2025–26"
+            },
+            {
+              "id": "rrb_ug_25_26_28",
+              "title_en": "NTPC UG PYQ Set 28",
+              "title_hi": "NTPC UG PYQ सेट 28",
+              "file_en": "rrb_ug_25_26_28e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/Undergraduate/PYQ/25-26/28e.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "year": "2025–26"
+            },
+            {
+              "id": "rrb_ug_25_26_29",
+              "title_en": "NTPC UG PYQ Set 29",
+              "title_hi": "NTPC UG PYQ सेट 29",
+              "file_en": "rrb_ug_25_26_29e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/Undergraduate/PYQ/25-26/29e.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "year": "2025–26"
+            },
+            {
+              "id": "rrb_ug_25_26_30",
+              "title_en": "NTPC UG PYQ Set 30",
+              "title_hi": "NTPC UG PYQ सेट 30",
+              "file_en": "rrb_ug_25_26_30e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/Undergraduate/PYQ/25-26/30e.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "year": "2025–26"
+            },
+            {
+              "id": "rrb_ug_25_26_31",
+              "title_en": "NTPC UG PYQ Set 31",
+              "title_hi": "NTPC UG PYQ सेट 31",
+              "file_en": "rrb_ug_25_26_31e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/Undergraduate/PYQ/25-26/31e.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "year": "2025–26"
+            },
+            {
+              "id": "rrb_ug_25_26_32",
+              "title_en": "NTPC UG PYQ Set 32",
+              "title_hi": "NTPC UG PYQ सेट 32",
+              "file_en": "rrb_ug_25_26_32e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/railway/Undergraduate/PYQ/25-26/32e.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "year": "2025–26"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ssc_exams",
+      "title_en": "SSC Exams",
+      "title_hi": "SSC परीक्षाएँ",
+      "subtitle_en": "CPO • Topic-Wise PYQs (2025–26)",
+      "subtitle_hi": "CPO • विषयवार PYQ (2025–26)",
+      "subsections": [
+        {
+          "id": "ssc_cpo",
+          "title_en": "SSC CPO",
+          "title_hi": "SSC CPO",
+          "topics": [
+            {
+              "id": "ssc_cpo_25_26_01",
+              "title_en": "SSC CPO PYQ Set 01",
+              "title_hi": "SSC CPO PYQ सेट 01",
+              "file_en": "ssc_cpo_25_26_01e.pdf",
+              "file_hi": "ssc_cpo_25_26_01h.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/SSC/CPO/PYQ/25-26/01e.pdf",
+              "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/SSC/CPO/PYQ/25-26/hindi/01h.pdf",
+              "encrypted": true,
+              "category": "PYQ",
+              "group": "CPO PYQ",
+              "year": "2025–26"
+            }
+          ]
         }
       ]
     },
@@ -1760,6 +2148,16 @@
           "file_hi": "static_10h.pdf",
           "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/Static/oneLiner/10e.pdf",
           "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/Static/oneLiner/hindi/10h.pdf",
+          "encrypted": true
+        },
+        {
+          "id": "static_sports_terms_01",
+          "title_en": "11. Sports Terminology & Terms",
+          "title_hi": "11. खेल शब्दावली एवं प्रमुख शब्द",
+          "file_en": "static_sports_terms_01e.pdf",
+          "file_hi": "static_sports_terms_01h.pdf",
+          "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/Static/sports/terms/01e.pdf",
+          "url_hi": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/Static/sports/terms/hindi/01h.pdf",
           "encrypted": true
         }
       ],
@@ -3258,8 +3656,8 @@
       "id": "books_notes",
       "title_en": "Books & Practice",
       "title_hi": "पुस्तकें एवं अभ्यास",
-      "subtitle_en": "Computer • Reasoning",
-      "subtitle_hi": "कम्प्यूटर • रीजनिंग",
+      "subtitle_en": "Computer • Reasoning • English",
+      "subtitle_hi": "कम्प्यूटर • रीजनिंग • English",
       "subsections": [
         {
           "id": "comp_book",
@@ -3805,6 +4203,31 @@
               "title_prefix_en": "Reasoning Chapter",
               "title_prefix_hi": "Reasoning Chapter",
               "encrypted": true
+            }
+          ]
+        },
+        {
+          "id": "eng_notes",
+          "title_en": "English Notes",
+          "title_hi": "English Notes",
+          "topics": [
+            {
+              "id": "eng_100rules_01",
+              "title_en": "100 Golden Rules of Grammar",
+              "title_hi": "100 Golden Rules of Grammar",
+              "file_en": "eng_100rules_01e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/ENGLISH/notes/100rules/01e.pdf",
+              "encrypted": true,
+              "group": "GRAMMAR"
+            },
+            {
+              "id": "eng_ows_01",
+              "title_en": "One Word Substitution (OWS)",
+              "title_hi": "One Word Substitution (OWS)",
+              "file_en": "eng_ows_01e.pdf",
+              "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/ENGLISH/notes/OWS/01e.pdf",
+              "encrypted": true,
+              "group": "VOCABULARY"
             }
           ]
         }
