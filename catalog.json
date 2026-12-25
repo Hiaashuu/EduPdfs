@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "sections": [
     {
       "id": "railway_exams",
@@ -1615,6 +1615,144 @@
               "group": "NTPC UG",
               "year": "2025–26"
             }
+          ],
+          "folder_rules": [
+            {
+              "id": "rrb_ug_25_26_auto",
+              "base_path": "railway/Undergraduate/PYQ/25-26",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "title_prefix_en": "NTPC UG PYQ Set",
+              "title_prefix_hi": "NTPC UG PYQ सेट",
+              "year": "2025–26",
+              "encrypted": true
+            },
+            {
+              "id": "rrb_ug_24_25_auto",
+              "base_path": "railway/Undergraduate/PYQ/24-25",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "category": "PYQ",
+              "group": "NTPC UG",
+              "title_prefix_en": "NTPC UG PYQ Set",
+              "title_prefix_hi": "NTPC UG PYQ सेट",
+              "year": "2024–25",
+              "encrypted": true
+            }
+          ]
+        },
+        {
+          "id": "rrb_ntpc_grad",
+          "title_en": "NTPC Graduate",
+          "title_hi": "NTPC ग्रेजुएट",
+          "categories": [
+            "PYQ"
+          ],
+          "folder_rules": [
+            {
+              "id": "rrb_grad_25_26",
+              "base_path": "railway/Graduate/PYQ/25-26",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "category": "PYQ",
+              "group": "NTPC GRADUATE",
+              "title_prefix_en": "NTPC Graduate Set",
+              "title_prefix_hi": "NTPC ग्रेजुएट सेट",
+              "year": "2025–26",
+              "encrypted": true
+            },
+            {
+              "id": "rrb_grad_24_25",
+              "base_path": "railway/Graduate/PYQ/24-25",
+              "pattern_en": "{nn}e.pdf",
+              "pattern_hi": "hindi/{nn}h.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "category": "PYQ",
+              "group": "NTPC GRADUATE",
+              "title_prefix_en": "NTPC Graduate Set",
+              "title_prefix_hi": "NTPC ग्रेजुएट सेट",
+              "year": "2024–25",
+              "encrypted": true
+            }
+          ]
+        },
+        {
+          "id": "rrb_ntpc",
+          "title_en": "NTPC",
+          "title_hi": "NTPC",
+          "folder_rules": [
+            {
+              "id": "rrb_ntpc_25_26_auto",
+              "base_path": "railway/NTPC/pyq/25-26",
+              "pattern_en": "{nn}e.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "category": "PYQ",
+              "group": "NTPC",
+              "title_prefix_en": "NTPC PYQ Set",
+              "title_prefix_hi": "NTPC PYQ सेट",
+              "year": "2025–26",
+              "encrypted": true,
+              "pattern_hi": "hindi/{nn}h.pdf"
+            },
+            {
+              "id": "rrb_ntpc_notes_auto",
+              "base_path": "railway/NTPC/notes",
+              "pattern_en": "{nn}e.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "category": "Notes",
+              "group": "NTPC NOTES",
+              "title_prefix_en": "NTPC Note",
+              "title_prefix_hi": "NTPC नोट्स",
+              "year": "",
+              "encrypted": true,
+              "pattern_hi": "hindi/{nn}h.pdf"
+            }
+          ]
+        },
+        {
+          "id": "rrb_alp",
+          "title_en": "ALP & Tech",
+          "title_hi": "ALP / टेक",
+          "folder_rules": [
+            {
+              "id": "rrb_alp_25_26_auto",
+              "base_path": "railway/ALP/pyq/25-26",
+              "pattern_en": "{nn}e.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "category": "PYQ",
+              "group": "ALP",
+              "title_prefix_en": "ALP PYQ Set",
+              "title_prefix_hi": "ALP PYQ सेट",
+              "year": "2025–26",
+              "encrypted": true,
+              "pattern_hi": "hindi/{nn}h.pdf"
+            },
+            {
+              "id": "rrb_alp_notes_auto",
+              "base_path": "railway/ALP/notes",
+              "pattern_en": "{nn}e.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "category": "Notes",
+              "group": "ALP NOTES",
+              "title_prefix_en": "ALP Note",
+              "title_prefix_hi": "ALP नोट्स",
+              "year": "",
+              "encrypted": true,
+              "pattern_hi": "hindi/{nn}h.pdf"
+            }
           ]
         }
       ]
@@ -1643,6 +1781,99 @@
               "category": "PYQ",
               "group": "CPO PYQ",
               "year": "2025–26"
+            }
+          ],
+          "folder_rules": [
+            {
+              "id": "ssc_cpo_25_26_auto",
+              "base_path": "SSC/CPO/PYQ/25-26",
+              "pattern_en": "{nn}e.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "category": "PYQ",
+              "group": "CPO PYQ",
+              "title_prefix_en": "SSC CPO PYQ Set",
+              "title_prefix_hi": "SSC CPO PYQ सेट",
+              "year": "2025–26",
+              "encrypted": true,
+              "pattern_hi": "hindi/{nn}h.pdf"
+            }
+          ]
+        },
+        {
+          "id": "ssc_cgl",
+          "title_en": "SSC CGL",
+          "title_hi": "SSC CGL",
+          "folder_rules": [
+            {
+              "id": "ssc_cgl_25_26_auto",
+              "base_path": "SSC/CGL/PYQ/25-26",
+              "pattern_en": "{nn}e.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "category": "PYQ",
+              "group": "CGL PYQ",
+              "title_prefix_en": "SSC CGL PYQ Set",
+              "title_prefix_hi": "SSC CGL PYQ सेट",
+              "year": "2025–26",
+              "encrypted": true,
+              "pattern_hi": "hindi/{nn}h.pdf"
+            },
+            {
+              "id": "ssc_cgl_notes_auto",
+              "base_path": "SSC/CGL/notes",
+              "pattern_en": "{nn}e.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "category": "Notes",
+              "group": "CGL NOTES",
+              "title_prefix_en": "CGL Note",
+              "title_prefix_hi": "CGL नोट्स",
+              "year": "",
+              "encrypted": true,
+              "pattern_hi": "hindi/{nn}h.pdf"
+            }
+          ]
+        },
+        {
+          "id": "ssc_chsl",
+          "title_en": "SSC CHSL",
+          "title_hi": "SSC CHSL",
+          "folder_rules": [
+            {
+              "id": "ssc_chsl_25_26_auto",
+              "base_path": "SSC/CHSL/PYQ/25-26",
+              "pattern_en": "{nn}e.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "category": "PYQ",
+              "group": "CHSL PYQ",
+              "title_prefix_en": "SSC CHSL PYQ Set",
+              "title_prefix_hi": "SSC CHSL PYQ सेट",
+              "year": "2025–26",
+              "encrypted": true,
+              "pattern_hi": "hindi/{nn}h.pdf"
+            }
+          ]
+        },
+        {
+          "id": "ssc_mts",
+          "title_en": "MTS & GD",
+          "title_hi": "MTS एवं GD",
+          "folder_rules": [
+            {
+              "id": "ssc_mts_25_26_auto",
+              "base_path": "SSC/MTS/PYQ/25-26",
+              "pattern_en": "{nn}e.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "category": "PYQ",
+              "group": "MTS PYQ",
+              "title_prefix_en": "SSC MTS PYQ Set",
+              "title_prefix_hi": "SSC MTS PYQ सेट",
+              "year": "2025–26",
+              "encrypted": true,
+              "pattern_hi": "hindi/{nn}h.pdf"
             }
           ]
         }
@@ -2166,13 +2397,29 @@
           "id": "static_auto",
           "base_path": "Static/oneLiner",
           "pattern_en": "{nn}e.pdf",
-          "pattern_hi": "hindi/{nn}h.pdf",
-          "start_index": 11,
+          "start_index": 1,
           "max_count": 50,
+          "category": "",
           "group": "",
-          "title_prefix_en": "Static GK",
-          "title_prefix_hi": "स्टैटिक GK",
-          "encrypted": true
+          "title_prefix_en": "Static GK Set",
+          "title_prefix_hi": "स्टैटिक GK सेट",
+          "year": "",
+          "encrypted": true,
+          "pattern_hi": "hindi/{nn}h.pdf"
+        },
+        {
+          "id": "static_sports_auto",
+          "base_path": "Static/sports/terms",
+          "pattern_en": "{nn}e.pdf",
+          "start_index": 1,
+          "max_count": 50,
+          "category": "",
+          "group": "",
+          "title_prefix_en": "Sports Terms Set",
+          "title_prefix_hi": "खेल शब्दावली सेट",
+          "year": "",
+          "encrypted": true,
+          "pattern_hi": "hindi/{nn}h.pdf"
         }
       ]
     },
@@ -4228,6 +4475,154 @@
               "url_en": "https://cdn.jsdelivr.net/gh/Hiaashuu/EduPdfs@main/ENGLISH/notes/OWS/01e.pdf",
               "encrypted": true,
               "group": "VOCABULARY"
+            }
+          ],
+          "folder_rules": [
+            {
+              "id": "eng_100rules_auto",
+              "base_path": "ENGLISH/notes/100rules",
+              "pattern_en": "{nn}e.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "category": "",
+              "group": "GRAMMAR",
+              "title_prefix_en": "Grammar Rules",
+              "title_prefix_hi": "Grammar Rules",
+              "year": "",
+              "encrypted": true
+            },
+            {
+              "id": "eng_ows_auto",
+              "base_path": "ENGLISH/notes/OWS",
+              "pattern_en": "{nn}e.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "category": "",
+              "group": "VOCABULARY",
+              "title_prefix_en": "One Word Substitution",
+              "title_prefix_hi": "One Word Substitution",
+              "year": "",
+              "encrypted": true
+            },
+            {
+              "id": "eng_idioms_auto",
+              "base_path": "ENGLISH/notes/idioms",
+              "pattern_en": "{nn}e.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "category": "",
+              "group": "VOCABULARY",
+              "title_prefix_en": "Idioms & Phrases",
+              "title_prefix_hi": "Idioms & Phrases",
+              "year": "",
+              "encrypted": true
+            }
+          ]
+        },
+        {
+          "id": "maths_book",
+          "title_en": "Maths",
+          "title_hi": "गणित",
+          "folder_rules": [
+            {
+              "id": "maths_arith_auto",
+              "base_path": "MATHS/arithmetic",
+              "pattern_en": "{nn}e.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "category": "",
+              "group": "ARITHMETIC",
+              "title_prefix_en": "Arithmetic Chapter",
+              "title_prefix_hi": "अंकगणित अध्याय",
+              "year": "",
+              "encrypted": true,
+              "pattern_hi": "hindi/{nn}h.pdf"
+            },
+            {
+              "id": "maths_adv_auto",
+              "base_path": "MATHS/advance",
+              "pattern_en": "{nn}e.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "category": "",
+              "group": "ADVANCE",
+              "title_prefix_en": "Advance Maths",
+              "title_prefix_hi": "एडवांस गणित",
+              "year": "",
+              "encrypted": true,
+              "pattern_hi": "hindi/{nn}h.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "general_science",
+      "title_en": "General Science",
+      "title_hi": "सामान्य विज्ञान",
+      "subtitle_en": "Physics • Chemistry • Biology",
+      "subtitle_hi": "भौतिकी • रसायन • जीव विज्ञान",
+      "subsections": [
+        {
+          "id": "gs_physics",
+          "title_en": "Physics",
+          "title_hi": "भौतिक विज्ञान",
+          "folder_rules": [
+            {
+              "id": "gs_phy_auto",
+              "base_path": "general_science/physics/notes",
+              "pattern_en": "{nn}e.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "category": "",
+              "group": "",
+              "title_prefix_en": "Physics Note",
+              "title_prefix_hi": "भौतिकी नोट्स",
+              "year": "",
+              "encrypted": true,
+              "pattern_hi": "hindi/{nn}h.pdf"
+            }
+          ]
+        },
+        {
+          "id": "gs_chemistry",
+          "title_en": "Chemistry",
+          "title_hi": "रसायन विज्ञान",
+          "folder_rules": [
+            {
+              "id": "gs_chem_auto",
+              "base_path": "general_science/chemistry/notes",
+              "pattern_en": "{nn}e.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "category": "",
+              "group": "",
+              "title_prefix_en": "Chemistry Note",
+              "title_prefix_hi": "रसायन नोट्स",
+              "year": "",
+              "encrypted": true,
+              "pattern_hi": "hindi/{nn}h.pdf"
+            }
+          ]
+        },
+        {
+          "id": "gs_biology",
+          "title_en": "Biology",
+          "title_hi": "जीव विज्ञान",
+          "folder_rules": [
+            {
+              "id": "gs_bio_auto",
+              "base_path": "general_science/biology/notes",
+              "pattern_en": "{nn}e.pdf",
+              "start_index": 1,
+              "max_count": 50,
+              "category": "",
+              "group": "",
+              "title_prefix_en": "Biology Note",
+              "title_prefix_hi": "जीव विज्ञान नोट्स",
+              "year": "",
+              "encrypted": true,
+              "pattern_hi": "hindi/{nn}h.pdf"
             }
           ]
         }
