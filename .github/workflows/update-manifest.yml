@@ -6,6 +6,8 @@ on:
       - main
     paths:
       - '**.pdf'
+      - '**.html'
+      - '**.htm'
   workflow_dispatch:
 
 permissions:
@@ -24,18 +26,19 @@ jobs:
           import json, os
           from datetime import datetime, timezone
 
-          pdfs = []
+          files_list = []
           for root, dirs, files in os.walk('.'):
               dirs[:] = [d for d in dirs if not d.startswith('.')]
               for f in files:
-                  if f.lower().endswith('.pdf'):
+                  fl = f.lower()
+                  if fl.endswith('.pdf') or fl.endswith('.html') or fl.endswith('.htm'):
                       rel = os.path.relpath(os.path.join(root, f), '.').replace('\\', '/')
-                      pdfs.append(rel)
+                      files_list.append(rel)
 
-          pdfs.sort()
+          files_list.sort()
           manifest = {
               "generated_at": datetime.now(timezone.utc).isoformat(),
-              "files": pdfs
+              "files": files_list
           }
           with open('files_manifest.json', 'w', encoding='utf-8') as out:
               json.dump(manifest, out, ensure_ascii=False, indent=2)
